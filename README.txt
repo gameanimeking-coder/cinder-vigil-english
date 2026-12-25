@@ -1,4 +1,4 @@
-CINDER VIGIL ENGLISH
+CINDER VIGIL ENGLISH 1.1
 A better English translation for Cinder Vigil (Steam), with fixes for blobbed letters and text that spills out of buttons.
 
 INSTALL
@@ -8,6 +8,7 @@ INSTALL
    Its full source code is in the "source" folder, and source\build.cmd builds it yourself.
 3. Set the game's language to English and start it from Steam as usual.
 
+UPDATING           Close the game and unzip the new version over this folder. Click Install again only if the folder moved.
 MOVED THE FOLDER?  Open CinderVigilEnglish.exe again and click Install.
 REMOVE             Open CinderVigilEnglish.exe and click Remove BEFORE deleting this folder.
 
@@ -20,5 +21,15 @@ WHAT IT DOES
 When you press Play, it adds the translation to the game's files. When you close the game, it puts the original
 files back, so Steam updates are never affected. New lines added by an update show in official English.
 If something goes wrong, look in log.txt.
+
+NEW IN 1.1
+- Text in the "Equipped" tag, prices, badges and tight buttons no longer sits on the painted frame.
+- Window titles and their icons are level with the rest of the row.
+- The "Upgrade" text in the skill panel is centred in its button.
+- The trader's Hidden Stock shows full item names instead of cutting them off.
+- The second weapon set's slots have more space between them, and the "Two-Handed" label no longer covers the
+  off-hand slots. The item card still says it.
+
+Newest version: https://github.com/gameanimeking-coder/cinder-vigil-english/releases/latest
 
 Needs Windows 10 or 11 and the Steam version of the game.
