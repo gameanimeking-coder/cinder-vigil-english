@@ -1,0 +1,44 @@
+# Cinder Vigil English
+
+A fan-made English translation mod for [Cinder Vigil](https://store.steampowered.com/app/5659500/) (灰烬远征) on Steam. It rewrites the official English to read more naturally and fixes how English text is drawn.
+
+**[Download the latest version](https://github.com/gameanimeking-coder/cinder-vigil-english/releases/latest/download/Cinder-Vigil-English.zip)**
+
+## What it does
+
+- About 14,450 lines of English, checked against the original Chinese.
+- Fixes the pixel letters m, w, M, W and N, which showed up as solid blocks.
+- Fixes speech bubbles and labels that were too narrow for English.
+- Keeps button and slot text inside its box, such as "Two-Handed" running over "Swap Weapon".
+- Keeps working after most game updates. New lines show in the official English until they are translated.
+
+## Install
+
+1. Download the zip and unzip the whole folder anywhere you like. Keep it there, because the game starts through it.
+2. Double-click `CinderVigilEnglish.exe` and click **Install**. Steam closes and reopens once.
+3. Set the game's language to English and start it from Steam as usual.
+
+Windows may show "Windows protected your PC" because the program isn't signed. The full source code is in this repository, and `source\build.cmd` builds it with the compiler that comes with Windows.
+
+**Moved the folder?** Open the program again and click **Install**.
+**Removing it?** Open the program and click **Remove** before you delete the folder.
+
+## The light on the main menu
+
+| Light | Meaning |
+|---|---|
+| 🟢 Green | Everything works. |
+| 🟡 Yellow | Partly working, with a list of what isn't. |
+| 🔴 Red | Not working, with the reason. The game is in its official English. |
+
+## How it works
+
+When you press Play, the launcher adds the translation to the game's files and updates the stored file hash to match. When you close the game, it puts the original files back, so Steam always updates untouched files. If anything looks unfamiliar after an update, it changes nothing and the game starts in its official English.
+
+## Problems
+
+Open an [issue](https://github.com/gameanimeking-coder/cinder-vigil-english/issues) with a screenshot and your `log.txt`.
+
+Needs Windows 10 or 11 and the Steam version of the game.
+
+This is an unofficial fan project and isn't connected to the game's developer. Cinder Vigil and its original text belong to their owners.

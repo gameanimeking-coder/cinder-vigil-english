@@ -1,0 +1,3062 @@
+{
+ "第一章": [
+  "Chapter I",
+  "Chapter 1"
+ ],
+ "第二章": [
+  "Chapter II",
+  "Chapter 2"
+ ],
+ "第三章": [
+  "Chapter III",
+  "Chapter 3"
+ ],
+ "第四章": [
+  "Chapter IV",
+  "Chapter 4"
+ ],
+ "第五章": [
+  "Chapter V",
+  "Chapter 5"
+ ],
+ "一人一半": [
+  "Half Each",
+  "Split Evenly"
+ ],
+ "一直会用": [
+  "Always Known",
+  "Always Use"
+ ],
+ "一键穿戴": [
+  "Auto Equip",
+  "Auto-Equip"
+ ],
+ "万灰同归": [
+  "Ten Thousand Ashes",
+  "All Ashes Return"
+ ],
+ "万誓同声": [
+  "One Voice",
+  "All Vows as One"
+ ],
+ "三像递誓": [
+  "Three Statues' Oath",
+  "Three Statues' Vow"
+ ],
+ "三誓同击": [
+  "Strike of Three Oaths",
+  "Strike of Three Vows"
+ ],
+ "三首争鸣": [
+  "Three-Headed Outcry",
+  "Three-Headed Clamor"
+ ],
+ "不会暴击": [
+  "No Critical Hits",
+  "Cannot deal Critical Hits"
+ ],
+ "不死斗魂": [
+  "Undying Fighting Spirit",
+  "Undying Battle Spirit"
+ ],
+ "不灭薪王": [
+  "Undying Flamekeeper",
+  "Undying Cinder King"
+ ],
+ "不熄的炉火": [
+  "The Furnace That Won't Die",
+  "The Unquenched Forge"
+ ],
+ "不醒冰胎": [
+  "Sleeping Ice Seed",
+  "Slumbering Ice Core"
+ ],
+ "两副牙口": [
+  "Two Sets of Teeth",
+  "Twin Jaws"
+ ],
+ "丧翎织扇": [
+  "Mourning Quill Fan",
+  "Dirgequill Fan"
+ ],
+ "主动技能概率提高": [
+  "Active Skill Odds Up",
+  "Active Skill Chance Up"
+ ],
+ "主动技能概率降低": [
+  "Active Skill Odds Down",
+  "Active Skill Chance Down"
+ ],
+ "举灯的瞎子": [
+  "Blind Lamplifter",
+  "Blind Lampbearer"
+ ],
+ "买东西": [
+  "Bought Items",
+  "Buy Items"
+ ],
+ "乱石堆": [
+  "Stone Pile",
+  "Loose Stones"
+ ],
+ "五境燃灯人": [
+  "Fivefold Lamplighter",
+  "Lampbearer of the Five Realms"
+ ],
+ "五更箭壶": [
+  "Arrow Jar of the Fifth Watch",
+  "Quiver of the Fifth Watch"
+ ],
+ "五爪结绳": [
+  "Five-Claw Knot Cord",
+  "Five-Claw Handwraps"
+ ],
+ "井渠闸板": [
+  "Well Canal Sluice",
+  "Well Sluice Gate"
+ ],
+ "亡军旗手的号骨": [
+  "Dead Host Standard Bearer's Signaling Bone",
+  "Dead Host Signal Bone"
+ ],
+ "亡军旗手的战靴": [
+  "Dead Host Standard Bearer's War Boots",
+  "Dead Host War Boots"
+ ],
+ "亡军旗手的手甲": [
+  "Dead Host Standard Bearer's Gauntlets",
+  "Dead Host Gauntlets"
+ ],
+ "亡军旗手的旗衣": [
+  "Dead Host Standard Bearer's Banner Garment",
+  "Dead Host Banner Shroud"
+ ],
+ "亡军旗手的旗镰": [
+  "Dead Host Standard Bearer's Banner Scythe",
+  "Dead Host Banner Scythe"
+ ],
+ "亡军旗手的铁面": [
+  "Dead Host Standard Bearer's Iron Visage",
+  "Dead Host Iron Mask"
+ ],
+ "亡军的旗手": [
+  "Banner Bearer of the Dead Host",
+  "Standard-Bearer of the Dead Host"
+ ],
+ "交棒手环": [
+  "Handoff Wristband",
+  "Relay Band"
+ ],
+ "亲王皮裤": [
+  "Royal Prince's Leather Trousers",
+  "Prince's Leather Breeches"
+ ],
+ "仓库材料": [
+  "Vault Material",
+  "Stash Materials"
+ ],
+ "仓窗环": [
+  "Granary Window Ring",
+  "Granary Keeper's Ring"
+ ],
+ "仰鹤细环": [
+  "Crane-Gazer's Fine Ring",
+  "Crane Watcher's Circlet"
+ ],
+ "伊泽尔的铁牌": [
+  "Izel's Iron Tag",
+  "Izel's Iron Token"
+ ],
+ "伏云晶匣": [
+  "Crouching Cloud Casket",
+  "Raincloud Casket"
+ ],
+ "伐木斧": [
+  "Woodcutting Axe",
+  "Woodcutter's Axe"
+ ],
+ "余火成纹": [
+  "Embers Into Patterns",
+  "Runes in the Embers"
+ ],
+ "余烬之心": [
+  "Heart of the Embers",
+  "Heart of Embers"
+ ],
+ "余烬晶球": [
+  "Ember Crystal Sphere",
+  "Ember Crystal"
+ ],
+ "余烬长杖": [
+  "Ember Long Staff",
+  "Ember Staff"
+ ],
+ "你在操作": [
+  "Your Control",
+  "In Control"
+ ],
+ "侍卫皮裤": [
+  "Bodyguard's Leather Trousers",
+  "Guard's Leather Trousers"
+ ],
+ "侍炉曲槌": [
+  "Furnace Attendant's Curved Hammer",
+  "Stoker's Crooked Hammer"
+ ],
+ "修满耐久": [
+  "Fully Repair Durability",
+  "Full Repair"
+ ],
+ "借夜一更": [
+  "One Borrowed Night Watch",
+  "A Borrowed Watch"
+ ],
+ "停机头冠": [
+  "Downtime Crown",
+  "Crown of the Stopped Clock"
+ ],
+ "元素吸收": [
+  "Element Absorb",
+  "Elemental Absorb"
+ ],
+ "光鹰箭": [
+  "Light-Hawk Arrow",
+  "Light Hawk Arrow"
+ ],
+ "免疫驱散": [
+  "Dispel Immunity",
+  "Immune to Dispel"
+ ],
+ "共炉重围": [
+  "Shared Furnace Heavy Apron",
+  "Forge Crew's Girdle"
+ ],
+ "兽皮衣": [
+  "Beast-Hide Coat",
+  "Beasthide Coat"
+ ],
+ "冰刺潮": [
+  "Ice-Spike Surge",
+  "Ice Spike Surge"
+ ],
+ "冰刺甲": [
+  "Ice-Spike Armor",
+  "Ice Spike Armor"
+ ],
+ "冰原狼皮靴": [
+  "Icefield Wolf Leather Boots",
+  "Icefield Wolfhide Boots"
+ ],
+ "冰川皮靴": [
+  "Glacier Leather Boots",
+  "Glacial Leather Boots"
+ ],
+ "冰川长矛": [
+  "Glacier Spear",
+  "Glacial Spear"
+ ],
+ "冰晶飞弹": [
+  "Ice Shard Bolt",
+  "Ice Crystal Bolt"
+ ],
+ "冰柱林": [
+  "Ice-Pillar Grove",
+  "Ice Pillar Grove"
+ ],
+ "冰棱投矛": [
+  "Ice Shard Throwing Spear",
+  "Ice Shard Javelin"
+ ],
+ "冰缝号手": [
+  "Icefissure Hornblower",
+  "Ice Fissure Hornblower"
+ ],
+ "冰雕群": [
+  "Ice-Statue Host",
+  "Ice Statue Host"
+ ],
+ "冰面臂盾": [
+  "Ice-Faced Arm Shield",
+  "Ice-Faced Buckler"
+ ],
+ "冲击剑": [
+  "Impact Sword",
+  "Impact Blade"
+ ],
+ "冲锋头盔": [
+  "Charge Helm",
+  "Charger's Helm"
+ ],
+ "决斗场": [
+  "Duel Arena",
+  "Dueling Arena"
+ ],
+ "决斗板甲": [
+  "Duel Plate Armor",
+  "Duelist's Plate"
+ ],
+ "冷却水闸": [
+  "Cooling Water Gate",
+  "Cooling Sluice Gate"
+ ],
+ "冷釉滴坠": [
+  "Cold Glaze Drop Pendant",
+  "Cold Glaze Pendant"
+ ],
+ "净瘴药": [
+  "Miasma Cleanse Draught",
+  "Miasma-Cleansing Draught"
+ ],
+ "净瘴药引": [
+  "Miasma Cleanse Draught Catalyst",
+  "Miasma-Cleansing Catalyst"
+ ],
+ "凝水短靴": [
+  "Condensate Ankle Boots",
+  "Dewdrop Boots"
+ ],
+ "凿誓石匠": [
+  "Oath Stonemason",
+  "Oath Carver"
+ ],
+ "分芒长弓": [
+  "Split Awn Longbow",
+  "Split-Tip Longbow"
+ ],
+ "分草尖": [
+  "Grassparting Point",
+  "Grass-Parting Spear"
+ ],
+ "刚换到": [
+  "Just Traded For",
+  "Just Traded"
+ ],
+ "初火圣典": [
+  "Firstfire Sacred Text",
+  "Firstfire Codex"
+ ],
+ "初火归人": [
+  "Return of the First Flame",
+  "Returned of Firstfire"
+ ],
+ "初火权杖": [
+  "Firstfire Rod",
+  "Firstfire Scepter"
+ ],
+ "初火的余温": [
+  "Firstfire Residual Heat",
+  "Warmth of the Firstfire"
+ ],
+ "初雷引杖": [
+  "First Thunder Channeling Rod",
+  "First Thunder Rod"
+ ],
+ "刺巢雨": [
+  "Thorn Nest Rain",
+  "Thorn Nest Volley"
+ ],
+ "刻向墓碑": [
+  "Bearing Gravestone",
+  "Carved into the Gravestone"
+ ],
+ "刻纹木偶": [
+  "Engraved Wooden Figure",
+  "Engraved Effigy"
+ ],
+ "前方横扫": [
+  "Front Sweep",
+  "Forward Sweep"
+ ],
+ "剑骷髅": [
+  "Sword Skeleton",
+  "Skeletal Swordsman"
+ ],
+ "剥皮小刀": [
+  "Little Skinning Knife",
+  "Small Skinning Knife"
+ ],
+ "剥誓投影": [
+  "Oath-Shearing Projection",
+  "Oath-Shearing Echo"
+ ],
+ "剿灭重盔": [
+  "Purge Heavy Helm",
+  "Purger's Greathelm"
+ ],
+ "加属性": [
+  "Raised Attributes",
+  "Bonus Attributes"
+ ],
+ "动态光照": [
+  "Dynamic Lights",
+  "Dynamic Lighting"
+ ],
+ "勇士板甲": [
+  "Valiant's Plate Armor",
+  "Valiant Plate"
+ ],
+ "勇士长枪": [
+  "Valiant's Spear",
+  "Valiant Spear"
+ ],
+ "千足织母": [
+  "Thousandleg Weaver-Mother",
+  "Thousand-Legged Weaver-Mother"
+ ],
+ "升一号符文": [
+  "Raise Rune One Rank",
+  "Upgrade Rune by 1 Rank"
+ ],
+ "卸绳枷": [
+  "Rope-Release Yoke",
+  "Hangman's Flail"
+ ],
+ "压乳手套": [
+  "Curd Press Gloves",
+  "Cheesemaker's Gloves"
+ ],
+ "压卷布衣": [
+  "Scroll-Press Cloth Garb",
+  "Scroll Binder's Shroud"
+ ],
+ "压声硬手": [
+  "Sound-Damping Hard Gloves",
+  "Hushed Gauntlets"
+ ],
+ "双手影环": [
+  "Two-Hand Shadow Ring",
+  "Shadow of Two Hands"
+ ],
+ "双窝披顶": [
+  "Twin-Nest Head Cover",
+  "Twin-Nest Hood"
+ ],
+ "双襟握扣": [
+  "Double-Lapel Grip Clasp",
+  "Double-Buckled Gauntlets"
+ ],
+ "反击者铁盾": [
+  "Riposter's Iron Shield",
+  "Iron Shield of Riposte"
+ ],
+ "取回残星图": [
+  "Retrieve the Fragmentary Star Chart",
+  "Retrieve the Broken Star Chart"
+ ],
+ "取回铜封名册": [
+  "Retrieve the Bronze-Sealed Roll",
+  "Retrieve the Bronze-Sealed Roster"
+ ],
+ "取水的人": [
+  "The Water Crew",
+  "The Water-Bearers"
+ ],
+ "受诅魔法书": [
+  "Cursed Spellbook",
+  "Cursed Grimoire"
+ ],
+ "叛国的谋士": [
+  "Traitor Adviser",
+  "Traitorous Advisor"
+ ],
+ "合声颈箍": [
+  "Harmonizing Neckband",
+  "Choral Torc"
+ ],
+ "吞名神像": [
+  "Name-Eating Idol",
+  "Name-Devouring Idol"
+ ],
+ "吟游诗人木盾": [
+  "Bard's Wood Shield",
+  "Bard's Wooden Shield"
+ ],
+ "听炭踏靴": [
+  "Coal-Listening Boots",
+  "Ember Listener's Boots"
+ ],
+ "听芽杖": [
+  "Budlistener Staff",
+  "Budding Cudgel"
+ ],
+ "听雪兜帽": [
+  "Snow Hood",
+  "Snow Listener's Hood"
+ ],
+ "吸魂者的招魂符": [
+  "Soul Drinker's Séance Talisman",
+  "Soul Drinker's Spirit Talisman"
+ ],
+ "吸魂者的收魂戒": [
+  "Soul Drinker's Soultrap Ring",
+  "Soul Drinker's Reaping Ring"
+ ],
+ "吹号的": [
+  "Horn Blower",
+  "Hornblower"
+ ],
+ "哑炭票": [
+  "Mute Coal Ticket",
+  "The Last Coal Ticket"
+ ],
+ "唤雨引杖": [
+  "Raincaller Channeling Rod",
+  "Raincaller's Rod"
+ ],
+ "唤雷枝": [
+  "Thundercalling Bough",
+  "Thundercaller Branch"
+ ],
+ "商队护卫的行头": [
+  "Caravan Guard's Outfit",
+  "Caravan Guard's Garb"
+ ],
+ "噬尸泥塑": [
+  "Corpse-Eating Servant",
+  "Corpse-Eating Effigy"
+ ],
+ "噬魂骨灵": [
+  "Soul-Eating Bone Wraith",
+  "Soul-Devouring Bone Spirit"
+ ],
+ "囚息没顶": [
+  "Prisoner's Breath Deluge",
+  "Suffocating Deluge"
+ ],
+ "回执指环": [
+  "Acknowledgment Band",
+  "Receipt Band"
+ ],
+ "回线缠手": [
+  "Loopback Handwraps",
+  "Looped-Wire Handwraps"
+ ],
+ "回门暗刃": [
+  "Backdoor Hidden Blade",
+  "Back Door Blade"
+ ],
+ "土系减伤": [
+  "Earth Dmg Reduction",
+  "Earth Damage Reduction"
+ ],
+ "圣殿执政官的杀意": [
+  "Temple Archon's Killing Intent",
+  "Temple Archon's Malice"
+ ],
+ "地狱矿洞": [
+  "Hell Mine",
+  "Infernal Mine"
+ ],
+ "坚甲重盾": [
+  "Reinforced Heavy Shield",
+  "Ironclad Heavy Shield"
+ ],
+ "垂冬与双炬": [
+  "Hanging Winter and Twin Torches",
+  "Lingering Winter and Twin Torches"
+ ],
+ "垒泥为誓": [
+  "Vow of Stacked Clay",
+  "Vow of Molded Clay"
+ ],
+ "城市重靴": [
+  "City Heavy Boots",
+  "City Watch Boots"
+ ],
+ "塑泥匠的泥手": [
+  "Clay Sculptor's Clay Hands",
+  "Clay Sculptor's Gloves"
+ ],
+ "墓园之主的权杖": [
+  "Graveyard Lord's Rod",
+  "Graveyard Lord's Scepter"
+ ],
+ "处刑曲": [
+  "Execution Song",
+  "Execution Hymn"
+ ],
+ "复现之剑": [
+  "Sword of Reproduction",
+  "Sword of Repetition"
+ ],
+ "夜班点名册": [
+  "Night Shift Roll",
+  "Night Shift Roster"
+ ],
+ "大行囊": [
+  "The Big Pack",
+  "Large Pack"
+ ],
+ "天空法师的法鞋": [
+  "Sky Mage's Shoes",
+  "Sky Mage's Boots"
+ ],
+ "头狼的獠斧": [
+  "Pack Leader's Fang Axe",
+  "Pack Leader's Fanged Axe"
+ ],
+ "夺轿铃": [
+  "Palanquin Bell Snatch",
+  "Seize the Palanquin Bell"
+ ],
+ "孕尸泥塑": [
+  "Corpse-Bearing Clay",
+  "Corpse-Bearing Clay Effigy"
+ ],
+ "守墓人的行头": [
+  "Gravekeeper's Outfit",
+  "Gravekeeper's Garb"
+ ],
+ "守夜人的旧甲": [
+  "Nightwatcher's Old Armor",
+  "Nightwatcher's Worn Armor"
+ ],
+ "守夜人的风帽": [
+  "Nightwatcher's Wind Hood",
+  "Nightwatcher's Cowl"
+ ],
+ "守夜人药匣": [
+  "Nightwatch Medicine Box",
+  "Nightwatch Medicine Case"
+ ],
+ "守夜手记": [
+  "Nightwatch Notebook",
+  "Nightwatch Journal"
+ ],
+ "守夜投矛": [
+  "Nightwatch Throwing Spear",
+  "Nightwatch Javelin"
+ ],
+ "守夜箭袋": [
+  "Nightwatch Quiver Bag",
+  "Nightwatch Quiver"
+ ],
+ "守夜纹盾": [
+  "Nightwatch Emblazoned Shield",
+  "Nightwatch Crest Shield"
+ ],
+ "守灯人的长袍": [
+  "Lamplighter's Robe",
+  "Lampkeeper's Robe"
+ ],
+ "安排同伴": [
+  "Managed Companion",
+  "Manage Companions"
+ ],
+ "定电网扣": [
+  "Shock Net Fastener",
+  "Grounding Band"
+ ],
+ "审判官的链锤": [
+  "Inquisitor's Chain Hammer",
+  "Inquisitor's Flail"
+ ],
+ "审判链锤": [
+  "Judgment Chain Hammer",
+  "Judgment Flail"
+ ],
+ "寻迹之环": [
+  "Trail Ring",
+  "Pathfinder's Ring"
+ ],
+ "封城钟锤": [
+  "Citysealing Bell Hammer",
+  "Curfew Bell Hammer"
+ ],
+ "封蜡灯灵": [
+  "Waxsealed Wisp",
+  "Wax-Sealed Wisp"
+ ],
+ "将死预言": [
+  "Prophecy of Near Death",
+  "Prophecy of Doom"
+ ],
+ "小木偶": [
+  "Little Wooden Figure",
+  "Wooden Puppet"
+ ],
+ "屠戮重锤": [
+  "Slaughter Warhammer",
+  "Slaughter Maul"
+ ],
+ "崩溃之刃": [
+  "Crash Blade",
+  "The Crashed Blade"
+ ],
+ "巡林猎囊": [
+  "Woodward's Hunting Bag",
+  "Ranger's Hunting Bag"
+ ],
+ "巡视者皮裤": [
+  "Patroller's Leather Trousers",
+  "Patroller's Leather Leggings"
+ ],
+ "巢穴怪": [
+  "Nest Monster",
+  "Nest Fiend"
+ ],
+ "左右巨臂": [
+  "Flanking Giant Arms",
+  "Twin Giant Arms"
+ ],
+ "巨龙卷": [
+  "Great Tornado",
+  "Great Cyclone"
+ ],
+ "已购入背包": [
+  "Bought to Inventory",
+  "Purchased to Inventory"
+ ],
+ "廊底归人": [
+  "Depths Returnee",
+  "Returned from the Depths"
+ ],
+ "弓与投矛": [
+  "Bow and Javelins",
+  "Bows and Javelins"
+ ],
+ "弓身抽火": [
+  "Bow Draws in Fire",
+  "Flame-Drawn Bow"
+ ],
+ "引雷杖": [
+  "Thunder Channeling Rod",
+  "Stormcaller Rod"
+ ],
+ "影手夜行衣": [
+  "Shadowhand's Nightwear",
+  "Shadowhand's Night Garb"
+ ],
+ "影手的暗器": [
+  "Shadowhand's Concealed Arms",
+  "Shadowhand's Hidden Blades"
+ ],
+ "影手面巾": [
+  "Shadowhand's Facecloth",
+  "Shadowhand's Mask"
+ ],
+ "待饮用": [
+  "To Drink",
+  "Ready to Drink"
+ ],
+ "御寒副戒": [
+  "Frost Ward Second Ring",
+  "Frost Ward Band"
+ ],
+ "怕近战": [
+  "Melee Weak",
+  "Weak to Melee"
+ ],
+ "怕远程": [
+  "Ranged Weak",
+  "Weak to Ranged"
+ ],
+ "悬封戒扣": [
+  "Hanging Seal Ring Clasp",
+  "Hanging Seal Ring"
+ ],
+ "悬钟纹盾": [
+  "Hanging Bell Shield",
+  "Leaning Bell Shield"
+ ],
+ "截桩铁槌": [
+  "Pilecutter Iron Hammer",
+  "Pilecutter Maul"
+ ],
+ "所有减伤": [
+  "All Dmg Reduction",
+  "All Damage Reduction"
+ ],
+ "手术机械": [
+  "Surgery Automaton",
+  "Surgical Automaton"
+ ],
+ "打开补给箱": [
+  "Open Supplies Chest",
+  "Open Supply Chest"
+ ],
+ "执勤影": [
+  "On-Duty Shadow",
+  "Vigil Shade"
+ ],
+ "抄送给你": [
+  "CC You In",
+  "CC'd to You"
+ ],
+ "护卫的臂盾": [
+  "Caravan Guard's Arm Shield",
+  "Caravan Guard's Buckler"
+ ],
+ "护卫的行路鞋": [
+  "Caravan Guard's Travel Shoes",
+  "Caravan Guard's Road Boots"
+ ],
+ "护卫的长戈": [
+  "Caravan Guard's Long Dagger-Axe",
+  "Caravan Guard's Javelin"
+ ],
+ "护箩缠手": [
+  "Basket Guard Handwraps",
+  "Basket Carrier's Handwraps"
+ ],
+ "抵抗者铁盾": [
+  "Resister's Iron Shield",
+  "Defier's Iron Shield"
+ ],
+ "抽出靴子": [
+  "Pull Out Boot",
+  "Pull Out the Boot"
+ ],
+ "拆信长衣": [
+  "Letter-Opener's Long Coat",
+  "Letter Reader's Robe"
+ ],
+ "招魂师": [
+  "Spirit Summoner",
+  "Spiritcaller"
+ ],
+ "拦草窄刃": [
+  "Weed-Clearing Narrowblade",
+  "Weedcutter Blade"
+ ],
+ "拿回鱼字": [
+  "Take Fish Back",
+  "Take Back the Fish"
+ ],
+ "持续减伤": [
+  "Lasting Mitigation",
+  "Lasting Damage Reduction"
+ ],
+ "持续追击": [
+  "Repeated Pursuit",
+  "Relentless Pursuit"
+ ],
+ "挑战首领投影": [
+  "Fight Boss Projection",
+  "Challenge Boss Projection"
+ ],
+ "挑芯爪": [
+  "Wick-Picking Claw",
+  "Wick Trimmer's Claw"
+ ],
+ "换岗铜绳": [
+  "Shift Change Bronze Cord",
+  "Watch-Change Torc"
+ ],
+ "换皮人的冬衣": [
+  "Skinchanger's Winterwear",
+  "Skinchanger's Winter Coat"
+ ],
+ "换皮人的反毛袄": [
+  "Skinchanger's Fur-Out Coat",
+  "Skinchanger's Pelt Coat"
+ ],
+ "换过九次绷带的": [
+  "Nine Bandage Changes",
+  "Nine-Times Bandaged"
+ ],
+ "换齿铁掌": [
+  "Iron Grips of Molting Teeth",
+  "Gauntlets of Shed Teeth"
+ ],
+ "掘墓人的口罩": [
+  "Gravedigger's Face Mask",
+  "Gravedigger's Mask"
+ ],
+ "掘墓人的土手套": [
+  "Gravedigger's Earth Gloves",
+  "Gravedigger's Dirty Gloves"
+ ],
+ "掘滩手衣": [
+  "Tidal Digging Mitts",
+  "Tideflat Digger's Gloves"
+ ],
+ "掘灰手": [
+  "Ashdigging Hands",
+  "Ash Digger's Gloves"
+ ],
+ "掩灰掌": [
+  "Ash-Covering Palm",
+  "Ash-Covered Gloves"
+ ],
+ "掷桩引雷": [
+  "Thunder Rod Throw",
+  "Lightning Rod Throw"
+ ],
+ "握镐的": [
+  "Pickaxe Gripper",
+  "Pick-Wielding"
+ ],
+ "撇墨骨坠": [
+  "Ink-Flick Bone Pendant",
+  "Inked Bone Pendant"
+ ],
+ "收肉刀": [
+  "Flesh Collector's Cleaver",
+  "Flesh Cleaver"
+ ],
+ "改稿长杖": [
+  "Long Staff of Revisions",
+  "Reviser's Staff"
+ ],
+ "攻速灵气": [
+  "Speed Aura",
+  "Haste Aura"
+ ],
+ "整备后再战": [
+  "Rearm and Retry",
+  "Regroup and Retry"
+ ],
+ "斜雨穿堤": [
+  "Slant Rain Breach",
+  "Slanting Rain"
+ ],
+ "斥候布裤": [
+  "Scout Cloth Trousers",
+  "Scout's Cloth Trousers"
+ ],
+ "旋风眼": [
+  "Whirlwind Eye",
+  "Eye of the Whirlwind"
+ ],
+ "无声履": [
+  "Soundless Shoes",
+  "Silent Treads"
+ ],
+ "无声滴檐": [
+  "Silent Eavesdrip",
+  "Silent Eaves"
+ ],
+ "无孔普通装备": [
+  "Normal Gear Without Sockets",
+  "Unsocketed Normal Gear"
+ ],
+ "无灯巷的遮面": [
+  "Lampless Alley's Face Cover",
+  "Lampless Alley's Mask"
+ ],
+ "日蚀引杖": [
+  "Eclipse Channeling Rod",
+  "Eclipse Rod"
+ ],
+ "日蚀晶球": [
+  "Eclipse Crystal Sphere",
+  "Eclipse Sphere"
+ ],
+ "日蚀长杖": [
+  "Eclipse Long Staff",
+  "Eclipse Longstaff"
+ ],
+ "星烬引杖": [
+  "Starcinder Channeling Rod",
+  "Starcinder Rod"
+ ],
+ "星烬晶核": [
+  "Starcinder Crystal Core",
+  "Starcinder Core"
+ ],
+ "星烬权杖": [
+  "Starcinder Rod",
+  "Starcinder Scepter"
+ ],
+ "星烬灵杖": [
+  "Starcinder Spirit Staff",
+  "Starcinder Staff"
+ ],
+ "星纹行囊": [
+  "Star-Patterned Pack",
+  "Starwoven Pack"
+ ],
+ "星能布帽": [
+  "Starpower Cloth Cap",
+  "Starweave Cap"
+ ],
+ "星落之杖": [
+  "Falling Star Staff",
+  "Starfall Staff"
+ ],
+ "晒席长衣": [
+  "Sun-Dried Mat Robe",
+  "Sun-Dried Reed Robe"
+ ],
+ "晒雷长兜": [
+  "Thunderdry Cowl",
+  "Rafter-Hung Hood"
+ ],
+ "晨星锤": [
+  "Morningstar Hammer",
+  "Morningstar Mace"
+ ],
+ "暖霜药引": [
+  "Frostwarm Draught Catalyst",
+  "Frost-Warming Draught Catalyst"
+ ],
+ "暴怒角斗士的战甲": [
+  "Enraged Gladiator's Battle Armor",
+  "Enraged Gladiator's Warplate"
+ ],
+ "最后的堡垒的守将": [
+  "Garrison Commander of Last Bastion",
+  "Commander of Last Bastion"
+ ],
+ "月影皮甲": [
+  "Moonshadow Hide Armor",
+  "Moonshadow Leather Armor"
+ ],
+ "朝圣者的手杖": [
+  "Pilgrim's Walking Staff",
+  "Pilgrim's Staff"
+ ],
+ "木圆盾": [
+  "Wooden Roundshield",
+  "Wooden Round Shield"
+ ],
+ "木柄钉锤": [
+  "Wood-Handled Studded Mace",
+  "Studded Mace"
+ ],
+ "木槌的响声": [
+  "Mallet Ring",
+  "Echo of the Mallet"
+ ],
+ "死亡海岸线": [
+  "Death Coast",
+  "Coast of the Dead"
+ ],
+ "残星图": [
+  "Fragmentary Star Chart",
+  "Fragmented Star Chart"
+ ],
+ "残火执旗人": [
+  "Ember Standard",
+  "Ember Standard-Bearer"
+ ],
+ "残酷角斗士的战甲": [
+  "Cruel Gladiator's Battle Armor",
+  "Cruel Gladiator's Warplate"
+ ],
+ "殓布手套": [
+  "Shroud Cloth Gloves",
+  "Shroudcloth Gloves"
+ ],
+ "气系减伤": [
+  "Air Dmg Reduction",
+  "Air Damage Reduction"
+ ],
+ "水系减伤": [
+  "Water Dmg Reduction",
+  "Water Damage Reduction"
+ ],
+ "永恒之圣邪": [
+  "Eternal Sacred Profanity",
+  "Eternal Good and Evil"
+ ],
+ "沉星之核": [
+  "Core of the Sunk Star",
+  "Core of the Sunken Star"
+ ],
+ "沉木鳄": [
+  "Sunklog Croc",
+  "Sunklog Crocodile"
+ ],
+ "沙卫臂盾": [
+  "Sandguard Arm Shield",
+  "Sandguard Buckler"
+ ],
+ "沙棘反曲弓": [
+  "Sea Buckthorn Recurve Bow",
+  "Sandthorn Recurve Bow"
+ ],
+ "沙棘箭壶": [
+  "Sea Buckthorn Arrow Jar",
+  "Sandthorn Quiver"
+ ],
+ "沙漠巡游者皮裤": [
+  "Desert Ranger's Leather Trousers",
+  "Desert Ranger Leather Trousers"
+ ],
+ "沙王冠": [
+  "Sand King Crown",
+  "Sand King's Crown"
+ ],
+ "沙王印戒": [
+  "Sand King Signet",
+  "Sand King's Signet"
+ ],
+ "沙纹圣盾": [
+  "Sand-Patterned Oathshield",
+  "Sand-Etched Oathshield"
+ ],
+ "沙纹弯刃": [
+  "Sand-Patterned Curved Blade",
+  "Sand-Etched Scimitar"
+ ],
+ "沙纹指环": [
+  "Sand-Patterned Band",
+  "Sand-Etched Band"
+ ],
+ "沙肺吹卵": [
+  "Sandlung Egg Gust",
+  "Egg Spray"
+ ],
+ "沙葬之主": [
+  "Lord of Sand Burials",
+  "Lord of Sand Burial"
+ ],
+ "沙蚕丝衣": [
+  "Sandworm Silk",
+  "Sandworm Silk Robe"
+ ],
+ "沙蝎镰": [
+  "Sandscorpion Sickle",
+  "Sand Scorpion Sickle"
+ ],
+ "守夜人徽记": [
+  "Nightwatch Badge",
+  "Nightwatcher Badge"
+ ],
+ "守夜人的遗物": [
+  "Relics of the Nightwatch",
+  "Relics of the Nightwatchers"
+ ],
+ "守夜人石棺": [
+  "Nightwatch Sarcophagus",
+  "Nightwatcher Sarcophagus"
+ ],
+ "篝火边的生意": [
+  "Fireside Trade",
+  "Trade by the Bonfire"
+ ],
+ "七次换手": [
+  "Seven Hands",
+  "Seven Owners"
+ ],
+ "三棱苫履": [
+  "Three-Ridge Straw Sandals",
+  "Three-Ridged Sandals"
+ ],
+ "三温炉爪": [
+  "Three-Heat Claw",
+  "Thrice-Tempered Claw"
+ ],
+ "下葬布": [
+  "Burial Shroud",
+  "Burial Cloth"
+ ],
+ "不屈的人生": [
+  "Unyielding Life",
+  "A Life Unbowed"
+ ],
+ "不死角斗士的战甲": [
+  "Undead Gladiator's Battle Armor",
+  "Deathless Gladiator's Battle Armor"
+ ],
+ "不死角斗士的战盔": [
+  "Undead Gladiator's Warhelm",
+  "Deathless Gladiator's Warhelm"
+ ],
+ "不死角斗士的战靴": [
+  "Undead Gladiator's Warboots",
+  "Deathless Gladiator's Warboots"
+ ],
+ "不死角斗士的护腿": [
+  "Undead Gladiator's Legguards",
+  "Deathless Gladiator's Legguards"
+ ],
+ "不落之盔": [
+  "Unfallen Helm",
+  "Helm of the Unfallen"
+ ],
+ "亡者冲锋": [
+  "Dead Men's Charge",
+  "Charge of the Dead"
+ ],
+ "什么都要先确认的学姐": [
+  "The Senior Who Double-Checks",
+  "The Senior Who Checks Everything"
+ ],
+ "伏沙矛手": [
+  "Buried Spearman",
+  "Sand-Buried Spearman"
+ ],
+ "低壁链扣": [
+  "Low Wall Shackle",
+  "Low-Wall Shackle"
+ ],
+ "余烬万藏囊": [
+  "Emberhoard Pack",
+  "Ember Hoard Pack"
+ ],
+ "余烬吊坠": [
+  "Ember Charm",
+  "Ember Amulet"
+ ],
+ "保护范围": [
+  "Protection Range",
+  "Guard Range"
+ ],
+ "保护钢盔": [
+  "Warding Steel Helm",
+  "Protective Steel Helm"
+ ],
+ "倒壳镰": [
+  "Huskturn Sickle",
+  "Husker's Sickle"
+ ],
+ "倒牙列冰": [
+  "Inverted Ice Fangs",
+  "Downturned Ice Fangs"
+ ],
+ "倒钩毒芦": [
+  "Barbed Venomreed",
+  "Barbed Poison Reed"
+ ],
+ "倚墙面盔": [
+  "Wallrest Visor",
+  "Wall Sleeper's Visor"
+ ],
+ "停尸灯钩": [
+  "Morgue Lamphook",
+  "Morgue Lamp Hook"
+ ],
+ "傍火铜冠": [
+  "Fireward Copper Crown",
+  "Fireside Copper Crown"
+ ],
+ "僵索裹衣": [
+  "Stiffcord Shroud",
+  "Stiff-Corded Shroud"
+ ],
+ "光盾墙": [
+  "Lightshield Wall",
+  "Wall of Light"
+ ],
+ "免疫禁疗": [
+  "Immune to Healing Block",
+  "Immune to Heal Block"
+ ],
+ "兽牙串": [
+  "Fang Fetish",
+  "Fang Strand"
+ ],
+ "再来一口": [
+  "Another Puff",
+  "Another Bite"
+ ],
+ "冰中留像": [
+  "Images in Ice",
+  "A Likeness Left in Ice"
+ ],
+ "冰款铜圈": [
+  "Frozen Dues Band",
+  "Frozen Copper Band"
+ ],
+ "冰釉拱窑": [
+  "Iceglaze Vault Kiln",
+  "The Iceglaze Kiln"
+ ],
+ "冰里睁着眼的": [
+  "Open Eyes in the Ice",
+  "Eyes Open in the Ice"
+ ],
+ "净井余供": [
+  "Purewell Offering",
+  "Clean Well Offering"
+ ],
+ "列旗绞光": [
+  "Bannerline Beam",
+  "Banner Row Beam"
+ ],
+ "初火晶核": [
+  "Firstfire Crystal Core",
+  "Firstfire Core"
+ ],
+ "删债印": [
+  "Debtcleaver Seal",
+  "Signet of Settled Debts"
+ ],
+ "别簧针": [
+  "Springcatch Pin",
+  "Spring Pin Dagger"
+ ],
+ "刮墓沿": [
+  "Tombside Scrape",
+  "Grave Scrape"
+ ],
+ "割网试刃": [
+  "Net-Cutting Trial Blade",
+  "Netcutter's Dagger"
+ ],
+ "劈柴人的遗憾": [
+  "Woodcutter's Regret",
+  "Woodsplitter's Regret"
+ ],
+ "十字星护符": [
+  "Cross-Star Amulet",
+  "Star Cross Amulet"
+ ],
+ "千瓦不坠": [
+  "Thousand Tiles Unfallen",
+  "A Thousand Tiles"
+ ],
+ "卡轮指刃": [
+  "Spokejam Fingerblade",
+  "Broken Spoke Claw"
+ ],
+ "卸刃前襟": [
+  "Disarming Plate",
+  "Unarmed Guest's Plate"
+ ],
+ "压棺换坡": [
+  "Coffin Ramp Press",
+  "Coffin Slide"
+ ],
+ "压衣盐": [
+  "Hemweight Salt",
+  "Salt-Weighted Shroud"
+ ],
+ "压鼓猎衣": [
+  "Hushed Drum Coat",
+  "Silent Drum Coat"
+ ],
+ "双弦之约": [
+  "Twinstring Pact",
+  "Pact of Two Strings"
+ ],
+ "双秤落棺": [
+  "Twin-Scale Coffinfall",
+  "Falling Coffin Scales"
+ ],
+ "叠壳角盔": [
+  "Layered Horn Helm",
+  "Double-Shelled Horn Helm"
+ ],
+ "合颌兽首": [
+  "Lockjaw Beasthead",
+  "Lockjaw Beast Head"
+ ],
+ "吐锈片": [
+  "Rustspit Shard",
+  "Rusted Tongue Amulet"
+ ],
+ "哑号兜冠": [
+  "Mute Horn Helm",
+  "Silent Hornblower's Crown"
+ ],
+ "唤群兽皮": [
+  "Packcaller Pelt",
+  "Pack Caller's Pelt"
+ ],
+ "唤群木舌": [
+  "Packcaller's Clapper",
+  "Pack Caller's Clapper"
+ ],
+ "喷火机关": [
+  "Flamejet Trap",
+  "Flame Jet Trap"
+ ],
+ "四篮运炭人": [
+  "Four-Basket Charcoal Carrier",
+  "The Charcoal Carrier"
+ ],
+ "回号幽灵": [
+  "Echohorn Wraith",
+  "Horn Echo Wraith"
+ ],
+ "回音木牌": [
+  "Echo Plaque",
+  "Echoing Plaque"
+ ],
+ "土系穿透": [
+  "Earth Pierce",
+  "Earth Penetration"
+ ],
+ "地心修行": [
+  "Earthcore Discipline",
+  "Earth Core Discipline"
+ ],
+ "地裂斩": [
+  "Earthsplit Slash",
+  "Earth-Splitting Slash"
+ ],
+ "坏誊本": [
+  "Faulty Transcript",
+  "Flawed Transcript"
+ ],
+ "坟土靴": [
+  "Gravesoil Boots",
+  "Grave Dirt Boots"
+ ],
+ "坠桨斧": [
+  "Oarweight Axe",
+  "Sunken Oar Axe"
+ ],
+ "坡口沉冠": [
+  "Heavy Pass Crown",
+  "Windy Pass Crown"
+ ],
+ "垫巢布冠": [
+  "Nestliner Cap",
+  "Bird's Nest Cap"
+ ],
+ "堕誓祭司": [
+  "Oathfallen Priest",
+  "Oathbroken Priest"
+ ],
+ "堕誓者伊泽尔": [
+  "Izel the Oathfallen",
+  "Izel the Oathbroken"
+ ],
+ "堤门欠条": [
+  "Dikegate Debt Note",
+  "The Sluicekeeper's Tab"
+ ],
+ "塔窗校炮": [
+  "Turret Aiming",
+  "Tower Window Aim"
+ ],
+ "天堑的": [
+  "Great Divide",
+  "Impassable"
+ ],
+ "夯砖重带": [
+  "Brickrammer Girdle",
+  "Brick Layer's Girdle"
+ ],
+ "失语绢兜": [
+  "Speechless Silk Hood",
+  "Silk Hood of Silence"
+ ],
+ "存档守护甲": [
+  "Savekeeper Armor",
+  "Save Keeper's Plate"
+ ],
+ "守灰瓮偶": [
+  "Ash Urn Sentinel",
+  "Ash Urn Figurine"
+ ],
+ "守灵腰带": [
+  "Wakekeeper's Belt",
+  "Vigil Keeper's Belt"
+ ],
+ "守炭獒": [
+  "Coalguard Mastiff",
+  "Coal Mastiff"
+ ],
+ "守誓面盔": [
+  "Oathkeeper Visored Helm",
+  "Oathkeeper Visor"
+ ],
+ "定浪重带": [
+  "Wavefast Girdle",
+  "Storm-Lashed Girdle"
+ ],
+ "宽皮腰带": [
+  "Wide Leather Belt",
+  "Broad Leather Belt"
+ ],
+ "寒渠回纹": [
+  "Frostchannel Meander",
+  "Frozen Canal Band"
+ ],
+ "封喉盐翅": [
+  "Choking Saltwings",
+  "Choking Salt Wings"
+ ],
+ "封窑经纬": [
+  "Kilnsealed Weave",
+  "Kiln-Fired Shroud"
+ ],
+ "封蛾印戒": [
+  "Mothseal Signet",
+  "Sealed Moth Signet"
+ ],
+ "封阶止雪": [
+  "Steps Sealed Against Snow",
+  "Steps Sealed Against the Snow"
+ ],
+ "封麻腰绳": [
+  "Knotted Hemp Girdle",
+  "Knotted Hemp Belt"
+ ],
+ "崖内风骨": [
+  "Windbone of the Cliff",
+  "Cliffwind Bone"
+ ],
+ "巫祭头骨": [
+  "Witch-Rite Skull",
+  "Ritualist's Skull"
+ ],
+ "已逝之物": [
+  "What Has Passed",
+  "Things Lost"
+ ],
+ "开夜者印戒": [
+  "Signet of the Nightkindler",
+  "Signet of the First Night"
+ ],
+ "开渠四役": [
+  "Four Canal Labors",
+  "The Canal Diggers"
+ ],
+ "开釉法眼": [
+  "Glaze-Opening Eye",
+  "Eye of the Glaze"
+ ],
+ "开雾晶": [
+  "Fogcleaver Crystal",
+  "Clearmist Crystal"
+ ],
+ "异教神火": [
+  "Pagan Godfire",
+  "Pagan Fire"
+ ],
+ "引线叉": [
+  "Leadwire Fork",
+  "Lightning Wire Rod"
+ ],
+ "待镶的胸甲": [
+  "Breastplate Awaiting Inlay",
+  "Unfinished Breastplate"
+ ],
+ "心跳苇结": [
+  "Heartbeat Reed Knot",
+  "Heartbeat Knot"
+ ],
+ "扛门足": [
+  "Gatebearer Treads",
+  "Gate Lifter's Greaves"
+ ],
+ "扣兔裘": [
+  "Snarehare Coat",
+  "Hare Trapper's Coat"
+ ],
+ "扣门环甲": [
+  "Doorknocker Mail",
+  "Door Knocker Mail"
+ ],
+ "抗魔石肤": [
+  "Spellward Stoneskin",
+  "Spell-Proof Stoneskin"
+ ],
+ "折灯额圈": [
+  "Broken Lamp Browband",
+  "Broken Lamp Circlet"
+ ],
+ "折熔枝": [
+  "Snapped Emberbough",
+  "Snapped Ember Branch"
+ ],
+ "折片门闩": [
+  "Folding-Blade Bolt",
+  "Folding Bolt Dagger"
+ ],
+ "护炭头巾": [
+  "Emberkeeper Hood",
+  "Ember Keeper's Hood"
+ ],
+ "拔腕拖行": [
+  "Wrist Drag",
+  "Dragged by the Wrist"
+ ],
+ "拖藤短棍": [
+  "Vinedrag Cudgel",
+  "Clinging Vine Cudgel"
+ ],
+ "招魂塔": [
+  "Spiritcall Tower",
+  "Spirit-Calling Tower"
+ ],
+ "拢泥面壳": [
+  "Hand-Molded Mask",
+  "Hand-Molded Clay Mask"
+ ],
+ "拴翎指": [
+  "Feathertether Fingers",
+  "Falconer's Gloves"
+ ],
+ "拾骨沙鸢": [
+  "Bonepicker Kite",
+  "Bone-Picking Kite"
+ ],
+ "挂网熔棚": [
+  "Net-Hung Smelter's Shed",
+  "The Netted Smelter"
+ ],
+ "挖渠弯骨": [
+  "Ditchcutter Bone",
+  "Ditch Digger's Bone"
+ ],
+ "挡雷小盾": [
+  "Thunder Ward Buckler",
+  "Hazard Finder's Buckler"
+ ],
+ "捉虫人之锤": [
+  "Bugcatcher's Hammer",
+  "Bug Catcher's Hammer"
+ ],
+ "捉虫手套": [
+  "Bugcatcher's Gloves",
+  "Bug Catcher's Gloves"
+ ],
+ "排炭窄带": [
+  "Charcoal Raker's Narrow Belt",
+  "Charcoal Raker's Sash"
+ ],
+ "描影纸环": [
+  "Shadowtrace Circlet",
+  "Traced Paper Circlet"
+ ],
+ "攀枝皮盔": [
+  "Boughclimber Pelt",
+  "Branch Climber's Pelt"
+ ],
+ "收夜大镰": [
+  "Nightreaper Scythe",
+  "Night Reaper's Scythe"
+ ],
+ "数檐法眼": [
+  "Raincount Eye",
+  "Orb of Ten Raindrops"
+ ],
+ "断列巡斧": [
+  "Rowbreaker Axe",
+  "Row Cutter's Axe"
+ ],
+ "断潮长锋": [
+  "Tidecleaver Longblade",
+  "Tidecutter Longsword"
+ ],
+ "断锁之手": [
+  "Hands That Break Locks",
+  "Lockbreaker's Hands"
+ ],
+ "无人换岗": [
+  "Unrelieved Watch",
+  "Nobody's Relief"
+ ],
+ "无灯巷的软底": [
+  "Lampless Alley's Softsoles",
+  "Lampless Alley's Soft Shoes"
+ ],
+ "时计腰带": [
+  "Timepiece Belt",
+  "Clockwork Belt"
+ ],
+ "晷针刮天": [
+  "Skyraking Gnomon",
+  "Sweeping Sundial"
+ ],
+ "暖霜药": [
+  "Frostwarm Draught",
+  "Frost-Warming Draught"
+ ],
+ "暗页长衣": [
+  "Darkpage Robe",
+  "Robe of the Dark Page"
+ ],
+ "替天挨雷的": [
+  "The One Who Bears Thunder",
+  "The Lightning Bearer"
+ ],
+ "束影四结": [
+  "Four Shadow Knots",
+  "Four-Knot Shadow Wraps"
+ ],
+ "杠雷矛": [
+  "Thunderbar Spear",
+  "Humming Rail Spear"
+ ],
+ "来讨东西的": [
+  "The One Come to Collect",
+  "The Debt Collector"
+ ],
+ "松脂重足": [
+  "Heavy Pitch Treads",
+  "Pine Pitch Greaves"
+ ],
+ "枯枝法杖": [
+  "Dead Branch Staff",
+  "Withered Branch Staff"
+ ],
+ "架骨镰": [
+  "Boneframe Sickle",
+  "Bone-Framed Sickle"
+ ],
+ "校距反炮": [
+  "Rangefinding Countershot",
+  "Ranged Counterfire"
+ ],
+ "桌角布环": [
+  "Tablecloth Wraps",
+  "Tablecloth Handwraps"
+ ],
+ "桨头小铃": [
+  "Oartip Bell",
+  "Oar Bell"
+ ],
+ "棚外飘羽": [
+  "Stray Feather",
+  "Stray Charred Feather"
+ ],
+ "榆匣收锋": [
+  "Elmcase Edge",
+  "Elm-Boxed Claw"
+ ],
+ "横渡碑盾": [
+  "Ferry Slab Shield",
+  "Gravestone Gangplank"
+ ],
+ "檐雪盾兵": [
+  "Cornice Shieldguard",
+  "Snowbound Shieldbearer"
+ ],
+ "止浪法球": [
+  "Wavecalm Orb",
+  "Stillwater Orb"
+ ],
+ "止雷药": [
+  "Thunderstill Draught",
+  "Thunder-Calming Draught"
+ ],
+ "止雷药引": [
+  "Thunderstill Draught Catalyst",
+  "Thunder-Calming Draught Catalyst"
+ ],
+ "歪码页": [
+  "Crooked Scale Pages",
+  "Miscopied Pages"
+ ],
+ "气系穿透": [
+  "Air Pierce",
+  "Air Penetration"
+ ],
+ "水系穿透": [
+  "Water Pierce",
+  "Water Penetration"
+ ],
+ "永动机的动轮": [
+  "Perpetual Engine's Drive Wheel",
+  "Perpetual Motion Drive Wheel"
+ ],
+ "永动机的护壁": [
+  "Perpetual Engine's Bulwark",
+  "Perpetual Motion Bulwark"
+ ],
+ "永动机的护胸": [
+  "Perpetual Engine's Chestguard",
+  "Perpetual Motion Chestguard"
+ ],
+ "永动机的护臂": [
+  "Perpetual Engine's Bracers",
+  "Perpetual Motion Bracers"
+ ],
+ "永动机的活塞": [
+  "Perpetual Engine's Piston",
+  "Perpetual Motion Piston"
+ ],
+ "永动机的蒸汽面罩": [
+  "Perpetual Engine's Steam Mask",
+  "Perpetual Motion Steam Mask"
+ ],
+ "永恒之固法": [
+  "Eternal Wardcraft",
+  "Eternal Ward"
+ ],
+ "永恒之战刺": [
+  "Eternal Warspike",
+  "Eternal War Spike"
+ ],
+ "沉声挂石": [
+  "Hushed Stone Pendant",
+  "Hushed Stone Amulet"
+ ],
+ "沉渡高杖": [
+  "Sunken Ferry Staff",
+  "Ferryman's Staff"
+ ],
+ "沟灯鞋": [
+  "Ditchlight Shoes",
+  "Ditch Lantern Boots"
+ ],
+ "没烧完的村长": [
+  "Half-Burned Headman",
+  "Half-Burned Village Chief"
+ ],
+ "泉炉挂誓": [
+  "Springhearth Oath",
+  "Hot Spring Prayer"
+ ],
+ "泥中铃环": [
+  "Bell Ring in the Mud",
+  "Mud-Caked Bell Ring"
+ ],
+ "泥爪归窟": [
+  "Mudclaws' Return",
+  "Return to the Den"
+ ],
+ "浅辙皮衣": [
+  "Fading Track Hide",
+  "Coat of Fading Tracks"
+ ],
+ "海王子的战靴": [
+  "Sea Prince's War Boots",
+  "Sea Prince's Warboots"
+ ],
+ "海王子的裤腿": [
+  "Sea Prince's Trouser Legs",
+  "Sea Prince's Breeches"
+ ],
+ "涨水泥偶": [
+  "Floodclay Idol",
+  "Flood Clay Idol"
+ ],
+ "淤渠针手": [
+  "Siltneedle Darter",
+  "Silt Needle Thrower"
+ ],
+ "混乱伤害免疫": [
+  "Immune to Confusion Damage",
+  "Immune to Chaos Damage"
+ ],
+ "混乱易伤": [
+  "Confusion Vulnerability",
+  "Chaos Vulnerability"
+ ],
+ "渊火晶核": [
+  "Abyssfire Crystal Core",
+  "Abyssfire Core"
+ ],
+ "渊雷引杖": [
+  "Abyssal Thunder Channeling Rod",
+  "Abyssal Thunder Rod"
+ ],
+ "渠底刻度": [
+  "Canalbed Gauge",
+  "Canal Water Mark"
+ ],
+ "渡魂人的船钱": [
+  "Soul Ferryman's Ferry Fare",
+  "Soul Ferryman's Fare"
+ ],
+ "渡魂人的蓑衣": [
+  "Soul Ferryman's Straw Rain Cape",
+  "Soul Ferryman's Straw Raincoat"
+ ],
+ "渡魂寿衣": [
+  "Soul Ferry Funeral Robe",
+  "Soul Ferry Shroud"
+ ],
+ "渡魂长镰": [
+  "Soul Ferry Long Scythe",
+  "Soul Ferry Scythe"
+ ],
+ "渣壳门卫": [
+  "Slagshell Guard",
+  "Slag-Shelled Guard"
+ ],
+ "游历者长袍": [
+  "Traveler's Robe",
+  "Wanderer's Robe"
+ ],
+ "游滩圆楯": [
+  "Shoalwalker Buckler",
+  "Wader's Buckler"
+ ],
+ "湿枝试弓": [
+  "Wetbough Trial Bow",
+  "Green Branch Bow"
+ ],
+ "满月之镰": [
+  "Full Moon Sickle",
+  "Full Moon Scythe"
+ ],
+ "满檐回羽": [
+  "Feathers Home to Roost",
+  "Home to Roost"
+ ],
+ "滩口退步": [
+  "Mudflat Backstep",
+  "Step Back from the Mud"
+ ],
+ "滴水铁檐": [
+  "Dripping Iron Brim",
+  "Dripping Iron Helm"
+ ],
+ "漏火风囊": [
+  "Flameleak Bellows",
+  "Leaking Bellows"
+ ],
+ "潮木臂盾": [
+  "Tidewood Buckler",
+  "Driftwood Buckler"
+ ],
+ "火系穿透": [
+  "Fire Pierce",
+  "Fire Penetration"
+ ],
+ "火锁倒扣": [
+  "Firelock Turned Down",
+  "Inverted Fire Lock"
+ ],
+ "灰印残片": [
+  "Ashseal Fragment",
+  "Ash Seal Fragment"
+ ],
+ "灰爪之誓": [
+  "Ashclaw's Oath",
+  "Ash Claw's Oath"
+ ],
+ "灰誓纹盾": [
+  "Ashvow Emblazoned Shield",
+  "Ashvow Crest Shield"
+ ],
+ "灰金封柜": [
+  "Ashgold Sealed Cabinet",
+  "Sealed Ash-Gold Cabinet"
+ ],
+ "炉匠的束带": [
+  "Furnacesmith's Sash",
+  "Furnace Smith's Belt"
+ ],
+ "炉栅唤锤": [
+  "Gratecaller Hammer",
+  "Furnace Grate Hammer"
+ ],
+ "炎狱领主的余烬": [
+  "Embers of the Flamegaol Lord",
+  "Embers of the Inferno Lord"
+ ],
+ "炙时银箍": [
+  "Searhour Circlet",
+  "Burn Counter's Circlet"
+ ],
+ "炮台废墟": [
+  "Battery Ruins",
+  "Turret Ruins"
+ ],
+ "点窟火镰": [
+  "Cavekindling Firesteel",
+  "Cave Lighter's Scythe"
+ ],
+ "炼狱斩剑": [
+  "Purgatory Cleaving Sword",
+  "Purgatory Cleaver"
+ ],
+ "炼骨的": [
+  "Bone Smelter",
+  "Bone-Smelting"
+ ],
+ "烂经抄手": [
+  "Rotpsalm Scribe",
+  "Rotted Psalm Scribe"
+ ],
+ "烛底汽珠": [
+  "Candlefume Pearl",
+  "Candle Smoke Pearl"
+ ],
+ "烟图权杖": [
+  "Smokechart Rod",
+  "Smoke Mapper's Rod"
+ ],
+ "烟晶法球": [
+  "Smoke Crystal Orb",
+  "Smoky Quartz Orb"
+ ],
+ "烬井长尺": [
+  "Cinderwell Gauge",
+  "Cinderwell Staff"
+ ],
+ "烬日的": [
+  "Ashen Sun",
+  "Burning Sun"
+ ],
+ "烬灰寿衣": [
+  "Cinder Ash Funeral Robe",
+  "Cinder Ash Shroud"
+ ],
+ "烬纹便鞋": [
+  "Cinder-Patterned Slippers",
+  "Cinderweave Slippers"
+ ],
+ "烬纹圣盾": [
+  "Cinder-Patterned Oathshield",
+  "Cinder-Etched Oathshield"
+ ],
+ "烬纹指环": [
+  "Cinder-Patterned Band",
+  "Cinder-Etched Band"
+ ],
+ "烬纹束带": [
+  "Cinder-Patterned Sash",
+  "Cinderweave Sash"
+ ],
+ "烬纹缠手": [
+  "Cinder-Patterned Handwraps",
+  "Cinderweave Handwraps"
+ ],
+ "焚化之境的永死": [
+  "Eternal Death of the Cinderlands",
+  "Eternal Death in the Realm of Pyres"
+ ],
+ "焚化龙人国王": [
+  "Incinerating Dragonkin King",
+  "Dragonkin King of Pyres"
+ ],
+ "焚灰药": [
+  "Ashburn Draught",
+  "Burnt Ash Draught"
+ ],
+ "焚灰药引": [
+  "Ashburn Draught Catalyst",
+  "Burnt Ash Draught Catalyst"
+ ],
+ "焦发缚偶": [
+  "Scorchbraid Effigy",
+  "Burnt-Hair Doll"
+ ],
+ "照鳞坠": [
+  "Scalelight Pendant",
+  "Lamplit Scale Pendant"
+ ],
+ "煨炷手衣": [
+  "Wickstoker Mitts",
+  "Wick Tender's Mitts"
+ ],
+ "熔尖长戟": [
+  "Molten-Tip Halberd",
+  "Molten-Tipped Halberd"
+ ],
+ "熔尖飞矛": [
+  "Moltentip Flying Spear",
+  "Molten-Tipped Javelin"
+ ],
+ "熔昼幕雨": [
+  "Molten Dayfall",
+  "Molten Rain"
+ ],
+ "熔晶奇迹": [
+  "Crystalforge Miracle",
+  "Miracle at the Crystal Altar"
+ ],
+ "熔铸冠盔": [
+  "Foundry-Forged Crowned Helm",
+  "Foundry Crowned Helm"
+ ],
+ "熔铸壁盾": [
+  "Foundry-Forged Wallshield",
+  "Foundry Wall Shield"
+ ],
+ "熔铸胫甲": [
+  "Foundry-Forged Greaves",
+  "Foundry Greaves"
+ ],
+ "熔铸臂盾": [
+  "Foundry-Forged Arm Shield",
+  "Foundry Buckler"
+ ],
+ "熔铸重带": [
+  "Foundry-Forged Girdle",
+  "Foundry Girdle"
+ ],
+ "熔铸重拳": [
+  "Foundry-Forged Heavy Fists",
+  "Foundry Gauntlets"
+ ],
+ "熔铸重铠": [
+  "Foundry-Forged Heavy Armor",
+  "Foundry Heavy Armor"
+ ],
+ "熔铸铁手": [
+  "Foundry-Forged Iron Gauntlets",
+  "Foundry Iron Gloves"
+ ],
+ "熔铸项圈": [
+  "Foundry-Forged Torc",
+  "Foundry Torc"
+ ],
+ "熔链重枷": [
+  "Molten Chain Heavy Flail",
+  "Molten Chain Flail"
+ ],
+ "燃烧的远乡": [
+  "Distant Homeland Ablaze",
+  "Burning Homeland"
+ ],
+ "燧梗臂盘": [
+  "Flintstem Buckler",
+  "Flint Striker's Buckler"
+ ],
+ "燧角侍炉": [
+  "Flinthorn Furnace Attendant",
+  "The Flinthorn Stoker"
+ ],
+ "爱人错过": [
+  "Missed Love",
+  "The One Who Got Away"
+ ],
+ "物理穿透": [
+  "Physical Pierce",
+  "Physical Penetration"
+ ],
+ "牵契面具": [
+  "Pactbound Mask",
+  "Contract Signer's Mask"
+ ],
+ "狂暴延长": [
+  "Longer Rage",
+  "Longer Berserk"
+ ],
+ "狂暴缩短": [
+  "Shorter Rage",
+  "Shorter Berserk"
+ ],
+ "狼牙项圈": [
+  "Wolffang Torc",
+  "Wolf Fang Torc"
+ ],
+ "猎豹投矛": [
+  "Cheetah Throwing Spear",
+  "Cheetah Javelin"
+ ],
+ "猎魔大剑": [
+  "Demon Hunter's Greatsword",
+  "Demonhunter's Greatsword"
+ ],
+ "王陵骨铃": [
+  "Royal Tomb Bone Bell",
+  "Royal Tomb Bell"
+ ],
+ "环视苇冠": [
+  "Reed Lookout Crown",
+  "Reed Lookout's Hood"
+ ],
+ "玻砂蚕": [
+  "Glassand Silkworm",
+  "Glass Sand Silkworm"
+ ],
+ "留声重束": [
+  "Sound-Holding Heavy Band",
+  "Echo Keeper's Girdle"
+ ],
+ "留火围衣": [
+  "Fire-Keeping Apron",
+  "Firekeeper's Apron"
+ ],
+ "留爪铁指": [
+  "Clawmarked Iron Fingers",
+  "Claw-Marked Gauntlets"
+ ],
+ "留痕皮带": [
+  "Trace-Marked Leather Belt",
+  "Scarred Leather Belt"
+ ],
+ "白木伐痕": [
+  "White Felling Mark",
+  "White Ring Axe"
+ ],
+ "白银戒指": [
+  "Silver Ring",
+  "Plain Silver Ring"
+ ],
+ "皮箭袋": [
+  "Leather Quiver Bag",
+  "Leather Quiver"
+ ],
+ "皮面罩": [
+  "Leather Facecover",
+  "Leather Face Wrap"
+ ],
+ "盐叉甲虫": [
+  "Saltfork Scarab",
+  "Salt Fork Scarab"
+ ],
+ "盐王的权槌": [
+  "Salt King's Scepter Hammer",
+  "Salt King's Scepter"
+ ],
+ "盐脚短矛": [
+  "Saltfoot Short Spear",
+  "Salt-Honed Javelin"
+ ],
+ "盐车额兜": [
+  "Saltcart Helm",
+  "Salt Hauler's Helm"
+ ],
+ "盐镜祭徒": [
+  "Saltmirror Acolyte",
+  "Salt Mirror Acolyte"
+ ],
+ "盘根兽首": [
+  "Rootwound Beast Mask",
+  "Root-Bound Beast Head"
+ ],
+ "看炉铁额": [
+  "Furnace Watch Iron Browband",
+  "Furnace Watcher's Helm"
+ ],
+ "看窑人册": [
+  "Kiln Watch Ledger",
+  "The Kiln Keepers"
+ ],
+ "眠卤布": [
+  "Brinesleep Cloth",
+  "Brine-Soaked Shroud"
+ ],
+ "石滩扣甲": [
+  "Shinglebank Clasp Mail",
+  "Fishhook Mail"
+ ],
+ "石环荒地": [
+  "Stonecircle Wastes",
+  "Stone Circle Wastes"
+ ],
+ "砂囊换孵": [
+  "Sandbrood Swap",
+  "Egg Sac Swap"
+ ],
+ "砌墙胸甲": [
+  "Mason's Breastplate",
+  "Bricklayer's Breastplate"
+ ],
+ "砖胎压印": [
+  "Unfired Brick Stamp",
+  "Brickmaker's Signet"
+ ],
+ "破甲重锤": [
+  "Armor Break Warhammer",
+  "Armorbreaker Hammer"
+ ],
+ "碎冰重锤": [
+  "Shattered Ice Maul",
+  "Icebreaker Maul"
+ ],
+ "碎骨链锤": [
+  "Bone Shatter Chain Hammer",
+  "Bonebreaker Flail"
+ ],
+ "磨跟细环": [
+  "Heelworn Band",
+  "Lamplighter's Band"
+ ],
+ "祛毒副戒": [
+  "Poison Ward Second Ring",
+  "Poison Ward Band"
+ ],
+ "神裔的圣壁": [
+  "Godscion's Holy Bulwark",
+  "Demigod's Holy Bulwark"
+ ],
+ "神裔的头环": [
+  "Godscion's Circlet",
+  "Demigod's Circlet"
+ ],
+ "神裔的指环": [
+  "Godscion's Band",
+  "Demigod's Band"
+ ],
+ "神裔的斩剑": [
+  "Godscion's Cleaving Sword",
+  "Demigod's Cleaver"
+ ],
+ "神裔的羽织": [
+  "Godscion's Feather Mantle",
+  "Demigod's Feather Mantle"
+ ],
+ "神裔的钥匙": [
+  "Godscion's Key",
+  "Demigod's Key"
+ ],
+ "祭血寿衣": [
+  "Blood Offering Funeral Robe",
+  "Sacrificial Shroud"
+ ],
+ "祭血短杖": [
+  "Blood Offering Wand",
+  "Sacrificial Wand"
+ ],
+ "祭血镰": [
+  "Blood Offering Sickle",
+  "Sacrificial Sickle"
+ ],
+ "秘传的": [
+  "Hidden Lore",
+  "Cryptic"
+ ],
+ "秘法折叠囊": [
+  "Arcane Foldbag",
+  "Arcane Folding Bag"
+ ],
+ "称铁重斧": [
+  "Iron-Weigher's Heavy Axe",
+  "Iron Weigher's Axe"
+ ],
+ "税门木牌": [
+  "Tollgate Plaque",
+  "Tollgate Sign"
+ ],
+ "稻骨短结": [
+  "Rice Straw Bone Knot",
+  "Straw and Bone Knot"
+ ],
+ "空喉额甲": [
+  "Hollowthroat Helm",
+  "Hollow-Throated Helm"
+ ],
+ "空影束皮": [
+  "Empty Shadow Leather Binding",
+  "Hollow Shadow Belt"
+ ],
+ "空气飞刃": [
+  "Flying Blade of Air",
+  "Blade of Wind"
+ ],
+ "空腹庙祝": [
+  "Hollowbelly Priest",
+  "Hollow-Bellied Priest"
+ ],
+ "空过梁": [
+  "Hollow Lintel",
+  "The Hollow Beam"
+ ],
+ "空阶祭匣": [
+  "Empty Step Coffer",
+  "Coffer on the Empty Step"
+ ],
+ "空鼓巫": [
+  "Hollowdrum Shaman",
+  "Hollow Drum Shaman"
+ ],
+ "穿墙者之靴": [
+  "Wallwalker's Boots",
+  "Wall Walker's Greaves"
+ ],
+ "穿心枪": [
+  "Heartpiercer Spear",
+  "Heart-Piercing Spear"
+ ],
+ "立仓横带": [
+  "Granary Crossbar Belt",
+  "Granary Bar Belt"
+ ],
+ "第一阶祷盾": [
+  "First Step Prayer Shield",
+  "Shield of the First Step"
+ ],
+ "第三章已通关": [
+  "Chapter III Cleared",
+  "Chapter 3 Cleared"
+ ],
+ "第三阶足铁": [
+  "Third Step Iron Shoes",
+  "Greaves of the Third Step"
+ ],
+ "第二阶短冠": [
+  "Second Step Low Crown",
+  "Crown of the Second Step"
+ ],
+ "第五笔录": [
+  "The Fifth Entry",
+  "The Fifth Stroke"
+ ],
+ "第四阶闭扣": [
+  "Fourth Step Locking Clasp",
+  "Belt of the Fourth Step"
+ ],
+ "筛日挂灯": [
+  "Sunsieve Lantern",
+  "Sunfilter Lantern"
+ ],
+ "筛泥牙串": [
+  "Siltfang Strand",
+  "Silted Fang Strand"
+ ],
+ "筛炭手": [
+  "Cindersifter Gloves",
+  "Charcoal Sifter's Gloves"
+ ],
+ "糖芦履": [
+  "Sweetreed Sandals",
+  "Sweet Reed Sandals"
+ ],
+ "系梁小冠": [
+  "Beambinder's Crown",
+  "Roof-Raising Crown"
+ ],
+ "纸界指环": [
+  "Paperbound Band",
+  "Paper-Bound Ring"
+ ],
+ "纸霜骨笔": [
+  "Frostpaper Bone Pen",
+  "Frosted Bone Pen"
+ ],
+ "绕潮骨索": [
+  "Tidewound Bone Cord",
+  "Tidal Bone Cord"
+ ],
+ "绕窝软靴": [
+  "Nest-Circling Soft Boots",
+  "Nest Stalker's Boots"
+ ],
+ "绕线护手": [
+  "Coil Grips",
+  "Coiled Wire Gloves"
+ ],
+ "绕骨纺锤": [
+  "Bonewound Spindle",
+  "Bone Spindle"
+ ],
+ "缄誓石面": [
+  "Oathseal Stone Face",
+  "Oath-Sealed Stone Face"
+ ],
+ "缚云铜柄": [
+  "Cloudbinder Copper Grip",
+  "Cloudbinder Rod"
+ ],
+ "缚魂骨铃": [
+  "Soulbind Bone Bell",
+  "Soulbinding Bell"
+ ],
+ "缝崖胸甲": [
+  "Cliffstitch Breastplate",
+  "Cliff Climber's Breastplate"
+ ],
+ "缺蜡小刀": [
+  "Waxnick Knife",
+  "Wax Seal Knife"
+ ],
+ "翻土横扫": [
+  "Gravesoil Sweep",
+  "Grave Dirt Sweep"
+ ],
+ "翻岗盔": [
+  "Ridgewatch Helm",
+  "Ridge Watch Helm"
+ ],
+ "耐火副戒": [
+  "Fire Ward Second Ring",
+  "Fire Ward Band"
+ ],
+ "背岭抓地甲": [
+  "Backridge Griptread Armor",
+  "Ridge Climber's Greaves"
+ ],
+ "背岭探矛队": [
+  "Backridge Spear Patrol",
+  "Ridge Spear Patrol"
+ ],
+ "背誓卫兵": [
+  "Oathbreak Guard",
+  "Oathbreaker Guard"
+ ],
+ "背风锁袍": [
+  "Leeward Chain Robe",
+  "Windbreak Mail"
+ ],
+ "胎雾法珠": [
+  "Wombmist Orb",
+  "Clouded Egg Orb"
+ ],
+ "胜利者魔袍": [
+  "Victor's Mystic Robe",
+  "Victor's Robe"
+ ],
+ "胸骨渡镰": [
+  "Breastbone Ferry Scythe",
+  "Breastbone Scythe"
+ ],
+ "能源破毁": [
+  "Power Rupture",
+  "Power Breaker"
+ ],
+ "脂灯面": [
+  "Tallowlamp Mask",
+  "Tallow Lamp Mask"
+ ],
+ "脱穗投杆": [
+  "Bare Awn Javelin",
+  "Bare Stalk Javelin"
+ ],
+ "芦哨矮鬼": [
+  "Reedpipe Imp",
+  "Reed Pipe Imp"
+ ],
+ "芦梢指时": [
+  "Reedtip Dial",
+  "Stormreed Staff"
+ ],
+ "苇口伏猎": [
+  "Reedmouth Ambush",
+  "Ambush in the Reeds"
+ ],
+ "苇面猎手": [
+  "Reedmask Hunter",
+  "Reed-Masked Hunter"
+ ],
+ "范围冰伤": [
+  "Area Cold Damage",
+  "Area Frost Damage"
+ ],
+ "荒野猎魔人重靴": [
+  "Wilds Demonhunter's Heavy Boots",
+  "Wild Demonhunter's Heavy Boots"
+ ],
+ "落砖重枷": [
+  "Brickfall Great Yoke",
+  "Brickfall Flail"
+ ],
+ "葬烬巨镰": [
+  "Cinder Burial Great Scythe",
+  "Ash Burial Scythe"
+ ],
+ "葬雪巨镰": [
+  "Snow Burial Great Scythe",
+  "Snow Burial Scythe"
+ ],
+ "藏籽小匣": [
+  "Seed Cache Box",
+  "Buried Seed Box"
+ ],
+ "藤王冠": [
+  "Vine King Crown",
+  "Vine King's Crown"
+ ],
+ "藤纹指环": [
+  "Vine-Patterned Band",
+  "Vine-Etched Band"
+ ],
+ "蚀命潮": [
+  "Lifeblight Tide",
+  "Life-Draining Tide"
+ ],
+ "蛇纹短杖": [
+  "Serpent-Patterned Wand",
+  "Serpent Wand"
+ ],
+ "蛾群割票": [
+  "Moth Ticket Cutter",
+  "Moth Ticket Clipper"
+ ],
+ "蜕壳笔": [
+  "Molting Pen",
+  "Shedding Pen"
+ ],
+ "蜡腹血蝇": [
+  "Waxbelly Bloodfly",
+  "Wax-Bellied Bloodfly"
+ ],
+ "蝎尾刺": [
+  "Scorpion Tail Stinger",
+  "Scorpion Stinger"
+ ],
+ "蝎钳拳刃": [
+  "Scorpion Pincer Fist Blade",
+  "Scorpion Pincer Katar"
+ ],
+ "融雪之戒": [
+  "Thaw Ring",
+  "Ring of Thaw"
+ ],
+ "血契祭台": [
+  "Bloodpact Altar",
+  "Blood Pact Altar"
+ ],
+ "血特别厚": [
+  "Tons of Life",
+  "Immense Life"
+ ],
+ "补满箭袋": [
+  "Fill Quiver Bag",
+  "Fill Quiver"
+ ],
+ "裂巢喷毒": [
+  "Nestburst Venom",
+  "Bursting Nest Venom"
+ ],
+ "裂穹跃砸": [
+  "Skycleaver Slam",
+  "Sky-Splitting Slam"
+ ],
+ "裂霜罐奴": [
+  "Splitfrost Urn Thrall",
+  "Frost-Cracked Urn Thrall"
+ ],
+ "覆口铜面": [
+  "Copper Mouthseal",
+  "Sealed-Mouth Copper Mask"
+ ],
+ "见过大场面的白色小母龙": [
+  "Worldly White Dragon",
+  "White Dragon Who's Seen It All"
+ ],
+ "观星者的指星杖": [
+  "Stargazer's Starpoint Staff",
+  "Stargazer's Pointing Rod"
+ ],
+ "观星者的星纹缠手": [
+  "Stargazer's Star-Patterned Handwraps",
+  "Stargazer's Handwraps"
+ ],
+ "观星者的陨铁坠": [
+  "Stargazer's Meteoric Iron Pendant",
+  "Stargazer's Meteorite Pendant"
+ ],
+ "观星者的额环": [
+  "Stargazer's Brow Circlet",
+  "Stargazer's Circlet"
+ ],
+ "誓石壁盾": [
+  "Oathstone Wallshield",
+  "Oathstone Wall Shield"
+ ],
+ "誓约拳刃": [
+  "Oathbound Fist Blade",
+  "Oathbound Katar"
+ ],
+ "誓约斩剑": [
+  "Oathbound Cleaving Sword",
+  "Oathbound Cleaver"
+ ],
+ "誓约箭壶": [
+  "Oathbound Arrow Jar",
+  "Oathbound Quiver"
+ ],
+ "誓约臂盾": [
+  "Oathbound Arm Shield",
+  "Oathbound Buckler"
+ ],
+ "誓约铁拳": [
+  "Oathbound Iron Fists",
+  "Oathbound Gauntlets"
+ ],
+ "誓约飞矛": [
+  "Oathbound Flying Spear",
+  "Oathbound Javelin"
+ ],
+ "警戒皮靴": [
+  "Watch Leather Boots",
+  "Sentry's Leather Boots"
+ ],
+ "认主的项圈": [
+  "Masterbound Torc",
+  "Loyal Hound's Collar"
+ ],
+ "试刀匕首": [
+  "Trial Blade Dagger",
+  "Test Cut Dagger"
+ ],
+ "试射短弓": [
+  "Trialshot Shortbow",
+  "Test Shot Shortbow"
+ ],
+ "试炼者腰带": [
+  "Trialgoer's Belt",
+  "Challenger's Belt"
+ ],
+ "赤膊氏族的换手斧": [
+  "Barechest Clan's Passed Axe",
+  "Barechest Clan's Switch-Hand Axe"
+ ],
+ "赤膊氏族的腹带": [
+  "Barechest Clan's Bellyband",
+  "Barechest Clan's Waist Wrap"
+ ],
+ "赤膊氏族的额角": [
+  "Barechest Clan's Brow Horn",
+  "Barechest Clan's Horned Helm"
+ ],
+ "走盐巨刃": [
+  "Salt Road Greatblade",
+  "Salt Road Greatsword"
+ ],
+ "走线猎户的结绳手": [
+  "Trapline Hunter's Knotter Gloves",
+  "Trapline Hunter's Rope Gloves"
+ ],
+ "趋灯腰裹": [
+  "Lampseeker Sash",
+  "Moth and Lantern Sash"
+ ],
+ "踏城之靴": [
+  "Citytreading Boots",
+  "City Wanderer's Boots"
+ ],
+ "踏浪靴": [
+  "Wavetread Boots",
+  "Wavewalker Boots"
+ ],
+ "踏脊收势": [
+  "Ridgewalker's Halt",
+  "Ridgewalker's Last Step"
+ ],
+ "踏葬桥": [
+  "Gravebridge Stomp",
+  "Grave Bridge Stomp"
+ ],
+ "踩窑胫靴": [
+  "Kilnwalker Boots",
+  "Kiln Walker's Greaves"
+ ],
+ "蹑滩轻履": [
+  "Mudflat Stalking Shoes",
+  "Mudflat Stalker's Sandals"
+ ],
+ "蹲伏苇衣": [
+  "Crouching Reed Mantle",
+  "Reed Ambush Cloak"
+ ],
+ "轻浆履": [
+  "Thin Paste Sandals",
+  "Paper Paste Sandals"
+ ],
+ "辕木项箍": [
+  "Drawbar Torc",
+  "Ox Yoke Torc"
+ ],
+ "辙契印": [
+  "Wheelmark Seal",
+  "Wheel Rut Signet"
+ ],
+ "运簧束带": [
+  "Spring Hauler's Sash",
+  "Copper Spring Sash"
+ ],
+ "返回选人": [
+  "To Character Select",
+  "Back"
+ ],
+ "远棚骨令": [
+  "Far Shelter Bone Warrant",
+  "Outpost Bone Pendant"
+ ],
+ "远灯长矛": [
+  "Far Lantern Spear",
+  "Distant Lantern Spear"
+ ],
+ "退水铅盘": [
+  "Ebbwater Lead Dish",
+  "Low Tide Buckler"
+ ],
+ "退潮之后": [
+  "After the Ebb",
+  "After the Tide"
+ ],
+ "退雷晶座": [
+  "Thunderward Pedestal",
+  "Thunderbane Crystal"
+ ],
+ "送葬者的腰绳": [
+  "Mourner's Waist Cord",
+  "Mourner's Belt"
+ ],
+ "送魂镰": [
+  "Soulfare Sickle",
+  "Soulsender's Sickle"
+ ],
+ "逆毛长衣": [
+  "Against the Nap",
+  "Against the Grain"
+ ],
+ "通神的": [
+  "Divine Insight",
+  "God-Touched"
+ ],
+ "避灰山兽首": [
+  "Ash-Averting Mountain Beast Head",
+  "Mountain Beast Head"
+ ],
+ "避雷副戒": [
+  "Lightning Ward Second Ring",
+  "Lightning Ward Band"
+ ],
+ "邪能护符": [
+  "Foul Power Amulet",
+  "Amulet of Foul Power"
+ ],
+ "酸皮堤盾": [
+  "Acidhide Levee Shield",
+  "Acid-Tanned Shield"
+ ],
+ "采骨镰": [
+  "Bonegatherer Sickle",
+  "Bone Gatherer's Sickle"
+ ],
+ "釉层晶座": [
+  "Glazed Crystal Stand",
+  "Glazed Crystal"
+ ],
+ "金箔坠昼": [
+  "Goldleaf Dayfall",
+  "Falling Gold Leaf"
+ ],
+ "针上露": [
+  "Needlepoint Dew",
+  "Dew on a Needle"
+ ],
+ "钉井槌": [
+  "Wellpeg Mallet",
+  "Well-Nailing Mallet"
+ ],
+ "钟梯鞋": [
+  "Belltower Stair Shoes",
+  "Belfry Stair Boots"
+ ],
+ "钳指护手": [
+  "Pincer Handguards",
+  "Pincer Gauntlets"
+ ],
+ "铁柩开缝": [
+  "Iron Coffin's Gap",
+  "The Coffin's Gap"
+ ],
+ "铁片胸甲": [
+  "Iron-Sheet Breastplate",
+  "Sheet-Iron Breastplate"
+ ],
+ "铁皮小盾": [
+  "Iron Hide Buckler",
+  "Sheet-Iron Buckler"
+ ],
+ "铁肺披板": [
+  "Ironlung Plate",
+  "Iron Lung Plate"
+ ],
+ "铁面回踱": [
+  "Ironmask's Return",
+  "Iron Mask's Return"
+ ],
+ "铜浮尖": [
+  "Copper Floatpoint",
+  "Copper Float Javelin"
+ ],
+ "银铃首饰盒": [
+  "Silverbell Jewelry Box",
+  "Silver Bell Jewelry Box"
+ ],
+ "铸班交棒": [
+  "Foundry Shift Handoff",
+  "The Foundry Crew"
+ ],
+ "铸空回廊": [
+  "Cast Echo Gallery",
+  "Echoing Hall"
+ ],
+ "锈押项箍": [
+  "Rustseal Torc",
+  "Rusted Seal Torc"
+ ],
+ "锈钟看守": [
+  "Rustbell Warden",
+  "Rusted Bell Warden"
+ ],
+ "镇影副戒": [
+  "Shadow Ward Second Ring",
+  "Shadow Ward Band"
+ ],
+ "镇影药": [
+  "Shadowcalm Draught",
+  "Shadow-Calming Draught"
+ ],
+ "镇影药引": [
+  "Shadowcalm Draught Catalyst",
+  "Shadow-Calming Draught Catalyst"
+ ],
+ "长眠者的指环": [
+  "Long Sleeper's Band",
+  "Ring of Long Sleep"
+ ],
+ "门内土客": [
+  "Clay Guest",
+  "Clay Doorkeeper"
+ ],
+ "闷厅铜铠": [
+  "Muffled Hall Bronze Armor",
+  "Muffled Bronze Armor"
+ ],
+ "闷窑火候册": [
+  "Sealed Kiln Firing Log",
+  "Kiln Firing Log"
+ ],
+ "闸下碎轮": [
+  "Shattered Sluice Wheel",
+  "Broken Waterwheel"
+ ],
+ "防火铜棚衣": [
+  "Fireproof Copper Shed Coat",
+  "Fireproof Copper Coat"
+ ],
+ "陵墓石人": [
+  "Tomb Stoneman",
+  "Tomb Statue"
+ ],
+ "集魔腰甲": [
+  "Spellgather Waistguard",
+  "Spellcatcher Waistguard"
+ ],
+ "雨祭司的引雨杖": [
+  "Rain Priest's Raincalling Staff",
+  "Rain Priest's Rainmaking Rod"
+ ],
+ "雨祭司的赤足履": [
+  "Rain Priest's Barefoot Shoes",
+  "Rain Priest's Foot Wraps"
+ ],
+ "雨祭图卷": [
+  "Rain Rite Illustrated Scroll",
+  "Rain Rite Scroll"
+ ],
+ "雨祭长袍": [
+  "Rain Rite Long Robe",
+  "Rain Rite Robe"
+ ],
+ "雨纹法球": [
+  "Rain-Patterned Orb",
+  "Rain-Etched Orb"
+ ],
+ "雪兔皮顶": [
+  "Snowhare Cap",
+  "Snow Hare Cap"
+ ],
+ "雪沟伏猎者": [
+  "Snowgully Stalker",
+  "Snow Gully Stalker"
+ ],
+ "雪砂滑履": [
+  "Snowgrit Slippers",
+  "Gritty Snow Sandals"
+ ],
+ "雪葬寿衣": [
+  "Snow Burial Funeral Robe",
+  "Snow Burial Shroud"
+ ],
+ "雷毒棱面": [
+  "Thundervenom Facet",
+  "Thunder and Venom Facet"
+ ],
+ "霜原猎人的箭筒": [
+  "Frostfield Hunter's Quiver",
+  "Frost Plains Hunter's Quiver"
+ ],
+ "霜哨钩斧手": [
+  "Frostwatch Hookaxe",
+  "Frostwatch Axeman"
+ ],
+ "霜巨人的腰椎": [
+  "Frost Giant's Lumbar Vertebra",
+  "Frost Giant's Backbone"
+ ],
+ "霜栅校针": [
+  "Frostrail Gauge",
+  "Frostfence Wand"
+ ],
+ "霜纹指环": [
+  "Frost-Patterned Band",
+  "Frost-Etched Band"
+ ],
+ "霜铁重拳": [
+  "Frostiron Heavy Fists",
+  "Frostiron Gauntlets"
+ ],
+ "霜链重枷": [
+  "Frostchain Heavy Flail",
+  "Frost Chain Flail"
+ ],
+ "青滤环": [
+  "Greenfilter Band",
+  "Green Water Band"
+ ],
+ "验坡长矛": [
+  "Slope-Probing Spear",
+  "Slope Scout's Spear"
+ ],
+ "验谷链锤": [
+  "Grain Tester's Hammer",
+  "Grain Tester's Flail"
+ ],
+ "骨冠督军": [
+  "Bonecrown Warlord",
+  "Bone Crown Warlord"
+ ],
+ "骨堂看守的尸衣": [
+  "Ossuary Warden's Burial Garment",
+  "Ossuary Warden's Burial Shroud"
+ ],
+ "骨堂看守的颅面": [
+  "Ossuary Warden's Skull Visage",
+  "Ossuary Warden's Skull Mask"
+ ],
+ "骨庭的白骨手": [
+  "Bone Court Bare Bone Hand",
+  "Bone Court Skeletal Hand"
+ ],
+ "骨牧指环": [
+  "Boneshepherd's Ring",
+  "Bone Shepherd's Ring"
+ ],
+ "骸骨盾卫": [
+  "Skeletal Shieldguard",
+  "Skeletal Shieldbearer"
+ ],
+ "魔剑士之足底": [
+  "Spellsword's Soles",
+  "Spellsword's Boots"
+ ],
+ "魔界王族的下装": [
+  "Demon Royal's Trousers",
+  "Demon Prince's Trousers"
+ ],
+ "魔界王族的手套": [
+  "Demon Royal's Gloves",
+  "Demon Prince's Gloves"
+ ],
+ "魔界王族的皇冠": [
+  "Demon Royal's Crown",
+  "Demon Prince's Crown"
+ ],
+ "魔界王族的皇袍": [
+  "Demon Royal's Robe",
+  "Demon Prince's Robe"
+ ],
+ "魔界王族的钻戒": [
+  "Demon Royal's Diamond Ring",
+  "Demon Prince's Diamond Ring"
+ ],
+ "魔界王族的靴子": [
+  "Demon Royal's Boots",
+  "Demon Prince's Boots"
+ ],
+ "鳞甲圆盾": [
+  "Scale Armor Round Shield",
+  "Scaled Round Shield"
+ ],
+ "鸦羽项链": [
+  "Ravenfeather Amulet",
+  "Raven Feather Amulet"
+ ],
+ "鹤足晶匣": [
+  "Cranefoot Crystal Box",
+  "Crane-Footed Crystal"
+ ],
+ "黑墨封牍": [
+  "Scrolls Sealed in Black Ink",
+  "Sealed in Black Ink"
+ ],
+ "黑沼织毒者": [
+  "Blackfen Venomweaver",
+  "Black Fen Venomweaver"
+ ],
+ "黑烟唱诗人": [
+  "Blacksmoke Cantor",
+  "Black Smoke Cantor"
+ ],
+ "黑锋之矛": [
+  "Blackedge Spear",
+  "Black-Edged Spear"
+ ],
+ "黑魔剑": [
+  "Black Spell Sword",
+  "Dark Magic Sword"
+ ]
+}
