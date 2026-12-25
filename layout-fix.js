@@ -90,6 +90,11 @@ width:max-content!important;max-width:none!important;height:auto!important;paddi
   style.textContent += `
 #camp .d-head.d-head>b{display:flex!important;align-items:center!important;align-self:center!important}
 #camp .d-skill-head>.d-go{align-content:center!important}
+#camp .d-head>.d-counted:has(>.d-count-chip){flex-wrap:wrap!important;align-content:center!important;gap:4px 6px!important;overflow:hidden auto!important;max-height:calc(80 * var(--ui-unit,1px))!important}
+#camp .d-head.d-head.d-head>.d-counted>.d-count-chip{padding:0 calc(6 * var(--ui-unit,1px)) 0 2px!important}
+body:has(>.d-item-float:not(.d-field-item)) #ui-tip{display:none!important}
+.d-item-card>.en-verdict{display:flex;flex-wrap:wrap;gap:0 1em;margin:0 0 .3em;font-weight:650;line-height:1.3}
+.d-item-card>.en-verdict i{font-style:normal;font-weight:400;opacity:.8}
 #camp .d-swap{column-gap:8px!important}
 #camp .d-shop-shelf .d-bet>span:not(.d-price){white-space:normal!important;overflow:visible!important;text-align:center!important;text-wrap:balance;padding:0 5px!important;box-sizing:border-box!important;font-size:clamp(12px,15 * var(--ui-basis,1px),18px)!important;line-height:1.15!important}`;
   document.head.append(style);
@@ -182,8 +187,31 @@ width:max-content!important;max-width:none!important;height:auto!important;paddi
     }
     seen.set(box, key(box));
   };
+  // An item card says "Upgrade", "Downgrade" or "Sidegrade" below every stat. Show it first.
+  const verdictFirst = card => {
+    if (card.querySelector(':scope>.en-verdict')) return;
+    const titles = [...card.querySelectorAll('.d-item-compare-title')], found = titles.map(t => ({ t, v: t.querySelector(':scope>b') })).filter(x => x.v);
+    if (!found.length) return;
+    const row = document.createElement('div');
+    row.className = 'en-verdict';
+    for (const { t, v } of found) {
+      const one = document.createElement('span');
+      if (titles.length > 1) { // two rings: say which slot each one is about, and leave the lower ones in place
+        one.append(Object.assign(document.createElement('i'), { textContent: t.firstChild.textContent.split(/[•·]/).pop().trim() + ' ' }), v.cloneNode(true));
+      } else one.append(v);
+      row.append(one);
+    }
+    card.prepend(row);
+    const box = card.closest('.d-item-float'), y = parseFloat(box?.style.top);
+    if (!(y >= 0)) return;
+    box.style.maxHeight = innerHeight - 16 + 'px'; // the game sized the card before this line was added
+    const over = box.getBoundingClientRect().bottom - (innerHeight - 8);
+    if (over > 0) box.style.top = Math.max(8, y - over) + 'px';
+  };
   const under = root => {
     if (!(root instanceof Element) || !root.isConnected) return;
+    if (root.matches('.d-item-card')) verdictFirst(root);
+    for (const e of root.querySelectorAll('.d-item-card')) verdictFirst(e);
     const tag = root.closest(TAG), up = root.closest(BOX);
     if (tag) giveRoom(tag);
     for (const e of root.querySelectorAll(TAG)) giveRoom(e);
@@ -211,3 +239,19 @@ width:max-content!important;max-width:none!important;height:auto!important;paddi
   document.fonts?.ready.then(() => soon(document.body));
   soon(document.body);
 } catch (e) { console.warn('[english layout]', e); } })();
+
+;(() => { try {
+  // Story scenes (after bosses and quests) showed a black screen: the game passes the picture as "./folder/file", but the
+  // browser looks for it next to the style file, in assets/, where it isn't. Give the full address instead.
+  if (typeof CSSStyleDeclaration === 'undefined') return;
+  const set = CSSStyleDeclaration.prototype.setProperty;
+  CSSStyleDeclaration.prototype.setProperty = function (name, value, ...rest) {
+    try {
+      if (String(name).startsWith('--')) {
+        const m = /^url\((["']?)(\.\/[^"')]+)\1\)$/.exec(String(value));
+        if (m) value = `url("${new URL(m[2], document.baseURI).href}")`;
+      }
+    } catch {}
+    return set.call(this, name, value, ...rest);
+  };
+} catch (e) { console.warn('[english story pictures]', e); } })();

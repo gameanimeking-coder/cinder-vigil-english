@@ -11,6 +11,8 @@ A fan-made English translation mod for [Cinder Vigil](https://store.steampowered
 - Fixes speech bubbles and labels that were too narrow for English.
 - Keeps text inside its button, tag or slot and off the decorated frame, such as the "Equipped" tag, prices and tight buttons.
 - Lines up window titles with the rest of their row, and shows full item names in the trader's Hidden Stock.
+- Brings back the pictures in story scenes after bosses and quests, which show only text on a black screen without the mod.
+- Shows "Upgrade", "Downgrade" or "Sidegrade" at the top of item cards, and wraps your materials at the trader into rows.
 - Removes the "Two-Handed" label that covered the off-hand slots. The item card still says it.
 - Keeps working after most game updates. New lines show in the official English until they are translated.
 
@@ -43,6 +45,7 @@ You are free to use this translation and these fixes in the game, at no cost and
 
 - **Translation:** `overrides.json` pairs each original Chinese line with the new English.
 - **Speech bubbles and labels:** English is drawn with 1px letter spacing but measured without it, so the boxes come out too narrow.
+- **Black story scenes:** `showIllustration` stores the picture as `url("./cg/...")` in `--cs-picture`. The browser resolves it from the style file in `assets/`, where the picture isn't. A full address fixes it.
 - **Blobbed letters and button text:** `layout-fix.js` shows the cause and a fix for each.
 
 ## Problems

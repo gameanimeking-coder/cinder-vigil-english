@@ -1,4 +1,4 @@
-CINDER VIGIL ENGLISH 1.1
+CINDER VIGIL ENGLISH 1.2
 A better English translation for Cinder Vigil (Steam), with fixes for blobbed letters and text that spills out of buttons.
 
 INSTALL
@@ -21,6 +21,14 @@ WHAT IT DOES
 When you press Play, it adds the translation to the game's files. When you close the game, it puts the original
 files back, so Steam updates are never affected. New lines added by an update show in official English.
 If something goes wrong, look in log.txt.
+
+NEW IN 1.2
+- Story scenes after bosses and quests show their pictures again. They were text on a black screen because of a bug in
+  the game itself.
+- Item cards show "Upgrade", "Downgrade" or "Sidegrade" at the top.
+- Six stat lines that read wrong on item cards are fixed, such as "of Damage as Life 4%" (now "Life Steal 4%").
+- Your materials at the trader wrap into rows instead of needing a scrollbar.
+- The "Off hand occupied by" hint no longer hides behind the item card.
 
 NEW IN 1.1
 - Text in the "Equipped" tag, prices, badges and tight buttons no longer sits on the painted frame.
