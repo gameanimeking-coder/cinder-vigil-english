@@ -35,6 +35,14 @@ Windows may show "Windows protected your PC" because the program isn't signed. T
 
 When you press Play, the launcher adds the translation to the game's files and updates the stored file hash to match. When you close the game, it puts the original files back, so Steam always updates untouched files. If anything looks unfamiliar after an update, it changes nothing and the game starts in its official English.
 
+## To the developer of Cinder Vigil
+
+You are free to use this translation and these fixes in the game, at no cost and without asking.
+
+- **Translation:** `overrides.json` pairs each original Chinese line with the new English.
+- **Speech bubbles and labels:** English is drawn with 1px letter spacing but measured without it, so the boxes come out too narrow.
+- **Blobbed letters and button text:** `layout-fix.js` shows the cause and a fix for each.
+
 ## Problems
 
 Open an [issue](https://github.com/gameanimeking-coder/cinder-vigil-english/issues) with a screenshot and your `log.txt`.
