@@ -9,7 +9,9 @@ A fan-made English translation mod for [Cinder Vigil](https://store.steampowered
 - About 14,450 lines of English, checked against the original Chinese.
 - Fixes the pixel letters m, w, M, W and N, which showed up as solid blocks.
 - Fixes speech bubbles and labels that were too narrow for English.
-- Keeps button and slot text inside its box, such as "Two-Handed" running over "Swap Weapon".
+- Keeps text inside its button, tag or slot and off the decorated frame, such as the "Equipped" tag, prices and tight buttons.
+- Lines up window titles with the rest of their row, and shows full item names in the trader's Hidden Stock.
+- Removes the "Two-Handed" label that covered the off-hand slots. The item card still says it.
 - Keeps working after most game updates. New lines show in the official English until they are translated.
 
 ## Install
