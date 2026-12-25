@@ -1,4 +1,4 @@
-CINDER VIGIL ENGLISH 1.2
+CINDER VIGIL ENGLISH 1.3
 A better English translation for Cinder Vigil (Steam), with fixes for blobbed letters and text that spills out of buttons.
 
 INSTALL
@@ -21,6 +21,13 @@ WHAT IT DOES
 When you press Play, it adds the translation to the game's files. When you close the game, it puts the original
 files back, so Steam updates are never affected. New lines added by an update show in official English.
 If something goes wrong, look in log.txt.
+
+NEW IN 1.3
+- Three new quests that teach crafting. Find the materials, and a ! appears over Brei or Isam in the chapter 1 camp. They
+  give you a starter item and materials, and you keep what you make. A picture guide shows each step.
+- "What can I make?" lists the runewords you have runes for.
+- F7 opens and closes the guide. Offline characters only. The quests add their items and progress to your character.
+- Don't want it? Delete crafting-guide.js from this folder.
 
 NEW IN 1.2
 - Story scenes after bosses and quests show their pictures again. They were text on a black screen because of a bug in

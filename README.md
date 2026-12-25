@@ -16,6 +16,22 @@ A fan-made English translation mod for [Cinder Vigil](https://store.steampowered
 - Removes the "Two-Handed" label that covered the off-hand slots. The item card still says it.
 - Keeps working after most game updates. New lines show in the official English until they are translated.
 
+## The crafting quests
+
+The game never explains its crafting, so the mod adds three quests that teach it. They use the game's own quest log.
+
+| Quest | Given by | Appears when you have | You make and keep |
+|---|---|---|---|
+| From White to Gold | Brei | 1 Enchanting Ash and 1 Exalting Ash | Yellow boots |
+| Three Into One | Isam | Any 3 gems | Armor with a merged gem |
+| Two Runes, One Word | Isam | 2 different runes, level 7 | A runeword hood |
+
+When you have the materials, a **!** appears over the quest giver in the chapter 1 camp. They give you the item and the materials you need. Isam's quests start after you have rescued him.
+
+A picture guide then shows each step, and the next thing to click glows. Its "What can I make?" page lists the runewords you have runes for. Press **F7** to open or close it.
+
+The quests work with offline characters only. They add their items and progress to your character. To remove them, delete `crafting-guide.js` from the mod folder. You keep what you made.
+
 ## Install
 
 1. Download the zip and unzip the whole folder anywhere you like. Keep it there, because the game starts through it.

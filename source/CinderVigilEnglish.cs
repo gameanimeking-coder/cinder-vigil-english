@@ -259,6 +259,8 @@ static class Program
 
             string fix = Path.Combine(Home, "layout-fix.js"), lamp = Path.Combine(Home, "status-light.js");
             if (File.Exists(fix)) { done += "\n" + File.ReadAllText(fix, Utf8); notes += ", layout fix on"; } else notes += ", layout fix MISSING";
+            string guide = Path.Combine(Home, "crafting-guide.js"); // optional: players may delete it
+            if (File.Exists(guide)) { done += "\n" + File.ReadAllText(guide, Utf8); notes += ", crafting guide on"; }
             if (File.Exists(lamp))
             {
                 var expect = new List<string>(); string w;
