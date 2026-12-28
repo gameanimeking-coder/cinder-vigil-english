@@ -201,38 +201,30 @@ static class Program
         using (var f = new FileStream(asar, FileMode.Open, FileAccess.Read, FileShare.Read))
         {
             // The English text table: normally en-*.js. If an update renames it, look through all scripts for it.
-            Entry table = null; string js = null;
+            // An update can leave an old build's copy next to the one in use (1.1.3 did), so every copy gets the translation.
+            var tables = new List<KeyValuePair<Entry, string>>();
             foreach (Entry e in Find(head, "en-[^\"]+\\.m?js"))
             {
                 string t = Utf8.GetString(ReadEntry(f, baseOff, e));
-                if (Likeness(t, words) >= 500) { table = e; js = t; break; }
+                if (Likeness(t, words) >= 500) tables.Add(new KeyValuePair<Entry, string>(e, t));
             }
-            if (table == null)
+            if (tables.Count == 0)
             {
-                int best = 500;
+                var found = new List<KeyValuePair<int, KeyValuePair<Entry, string>>>();
                 foreach (Entry e in Find(head, "[^\"]+\\.m?js"))
                 {
                     if (e.Size < 200000 || e.Size > 5000000 || e.Name.StartsWith("main")) continue;
                     string t = Utf8.GetString(ReadEntry(f, baseOff, e));
                     int n = Likeness(t, words);
-                    if (n > best) { best = n; table = e; js = t; }
+                    if (n > 500) found.Add(new KeyValuePair<int, KeyValuePair<Entry, string>>(n, new KeyValuePair<Entry, string>(e, t)));
                 }
-                if (table != null) notes += ", text file found as " + table.Name;
+                // Copies of the English table score about the same; anything far below the best is another language.
+                if (found.Count > 0) { int best = found.Max(x => x.Key); tables = found.Where(x => x.Key >= best * 0.8).Select(x => x.Value).ToList(); }
+                if (tables.Count > 0) notes += ", text file found as " + string.Join(" + ", tables.Select(x => x.Key.Name));
             }
-            if (table == null) throw new Exception("The English text file was not found; the game's file layout has changed.");
+            if (tables.Count == 0) throw new Exception("The English text file was not found; the game's file layout has changed.");
 
             var names = Optional<Dictionary<string, string[]>>("names.json") ?? new Dictionary<string, string[]>();
-            string done = Pair.Replace(js, x =>
-            {
-                string k = Text(x.Groups[1].Value), v = Text(x.Groups[3].Value), t;
-                if (words.TryGetValue(k, out t))
-                {
-                    if (SameSlots(v, t)) applied++; else { kept++; t = v; }
-                }
-                else { t = Tidy(k, v, names); fresh[k] = t; }
-                return x.Groups[1].Value + x.Groups[2].Value + JsString(t);
-            });
-
             bool loading = false;
             // The loading screen is a separate extra: if it cannot be done, everything else still goes in.
             try
@@ -258,23 +250,42 @@ static class Program
             catch (Exception e) { loading = false; notes += ", loading screen skipped (" + e.Message + ")"; }
 
             string fix = Path.Combine(Home, "layout-fix.js"), lamp = Path.Combine(Home, "status-light.js");
-            if (File.Exists(fix)) { done += "\n" + File.ReadAllText(fix, Utf8); notes += ", layout fix on"; } else notes += ", layout fix MISSING";
             string guide = Path.Combine(Home, "crafting-guide.js"); // optional: players may delete it
-            if (File.Exists(guide)) { done += "\n" + File.ReadAllText(guide, Utf8); notes += ", crafting guide on"; }
-            if (File.Exists(lamp))
+            string extras = "";
+            if (File.Exists(fix)) { extras += "\n" + File.ReadAllText(fix, Utf8); notes += ", layout fix on"; } else notes += ", layout fix MISSING";
+            if (File.Exists(guide)) { extras += "\n" + File.ReadAllText(guide, Utf8); notes += ", crafting guide on"; }
+            if (tables.Count > 1) notes += ", " + tables.Count + " copies of the text file";
+
+            foreach (var table in tables)
             {
-                var expect = new List<string>(); string w;
-                foreach (string k in new[] { "设置", "退出", "更新说明", "模组" }) if (words.TryGetValue(k, out w)) expect.Add(w);
-                done += "\n;globalThis.__englishFix=" + Json.Serialize(new { applied, official = fresh.Count + kept, loading, names = names.Count > 0, expect }) + ";\n" + File.ReadAllText(lamp, Utf8);
+                int hits = 0, left = 0; // counted per copy, so the status light speaks for the copy the game loads
+                var missing = new HashSet<string>();
+                string done = Pair.Replace(table.Value, x =>
+                {
+                    string k = Text(x.Groups[1].Value), v = Text(x.Groups[3].Value), t;
+                    if (words.TryGetValue(k, out t))
+                    {
+                        if (SameSlots(v, t)) hits++; else { left++; t = v; }
+                    }
+                    else { t = Tidy(k, v, names); fresh[k] = t; missing.Add(k); }
+                    return x.Groups[1].Value + x.Groups[2].Value + JsString(t);
+                }) + extras;
+                applied = Math.Max(applied, hits); kept = Math.Max(kept, left);
+                if (File.Exists(lamp))
+                {
+                    var expect = new List<string>(); string w;
+                    foreach (string k in new[] { "设置", "退出", "更新说明", "模组" }) if (words.TryGetValue(k, out w)) expect.Add(w);
+                    done += "\n;globalThis.__englishFix=" + Json.Serialize(new { applied = hits, official = missing.Count + left, loading, names = names.Count > 0, expect }) + ";\n" + File.ReadAllText(lamp, Utf8);
+                }
+                head = Swap(head, table.Key.Raw, NewEntry(table.Key, Utf8.GetBytes(done), at - baseOff, added, ref at));
             }
-            head = Swap(head, table.Raw, NewEntry(table, Utf8.GetBytes(done), at - baseOff, added, ref at));
         }
 
         // The header must keep its exact length. If it grew by a few digits, take the room from a licence note or readme the game never reads.
         byte[] next = Utf8.GetBytes(head);
-        if (next.Length > header.Length)
+        for (int tries = 0; next.Length > header.Length && tries < 20; tries++)
         {
-            Entry spare = Find(head, "FusionPixel-SOURCE\\.txt|README\\.md|LICENSE(?:\\.\\w+)?|[^\"]+\\.(?:md|map|d\\.ts)").OrderByDescending(e => e.Raw.Length).FirstOrDefault();
+            Entry spare = Find(head, "FusionPixel-SOURCE\\.txt|README\\.md|LICENSE(?:\\.\\w+)?|[^\"]+\\.(?:md|map|d\\.ts)").Where(e => e.Size > 0).OrderByDescending(e => e.Raw.Length).FirstOrDefault();
             if (spare == null) throw new Exception("No room in the archive header.");
             head = Swap(head, spare.Raw, "\"" + spare.Name + "\":{\"size\":0,\"offset\":\"0\"}");
             next = Utf8.GetBytes(head);

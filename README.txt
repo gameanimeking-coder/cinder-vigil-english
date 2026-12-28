@@ -1,4 +1,4 @@
-CINDER VIGIL ENGLISH 1.3
+CINDER VIGIL ENGLISH 1.4
 A better English translation for Cinder Vigil (Steam), with fixes for blobbed letters and text that spills out of buttons.
 
 INSTALL
@@ -21,6 +21,11 @@ WHAT IT DOES
 When you press Play, it adds the translation to the game's files. When you close the game, it puts the original
 files back, so Steam updates are never affected. New lines added by an update show in official English.
 If something goes wrong, look in log.txt.
+
+NEW IN 1.4
+- Works with game version 1.1.3 again. That update left two copies of the English text in the game, and the mod changed
+  the one the game doesn't use, so the translation, the fixes and the crafting quests were all missing.
+- The mod now changes every copy it finds, so the same thing can't break it again.
 
 NEW IN 1.3
 - Three new quests that teach crafting. Find the materials, and a ! appears over Brei or Isam in the chapter 1 camp. They
